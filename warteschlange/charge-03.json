@@ -1,0 +1,1545 @@
+{
+ "charge": 3,
+ "start": "2026-12-04",
+ "zeitzone": "Europe/Berlin",
+ "uhrzeit": {
+  "video": "18:30",
+  "karussell": "12:30"
+ },
+ "hinweis": "Freigabe über die Kanalzentrale in claude.ai; Claude überträgt sie als Feld „freigegeben“.",
+ "stand": "freigegeben 30.11.2026 (alle 37); Upload 06.12.2026 verspätet: Tag 1–3 (04.–06.12.) ausgefallen, diese 4 Beiträge auf Tag 31–33 (03.–05.01.2027) verschoben",
+ "beitraege": [
+  {
+   "angepinnter_kommentar": "Bauchgefühl oder nur Gewohnheit – woran erkennst du den Unterschied?",
+   "buchhinweis": false,
+   "einheit_id": "E-084",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Fühlt sich falsch an, also ist es falsch.“",
+   "id": "C03-T04-V",
+   "instagram_caption": "Neues fühlt sich fast immer falsch an. Das sagt etwas über die Gewohnheit, nicht über das Vorhaben. Was hast du zu früh abgebrochen?",
+   "instagram_hashtags": [
+    "#mindset",
+    "#bauchgefuehl",
+    "#motivation",
+    "#neuanfang"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "tiktok",
+    "instagram"
+   ],
+   "pruefung": 82,
+   "quelle": "",
+   "serie": "Denkfehler",
+   "serie_nummer": 12,
+   "sprechtext": "[confident] „Fühlt sich falsch an, also ist es falsch.“ Klingt logisch, stimmt aber oft nicht. Die erste Woche im neuen Job, das erste Training im neuen Studio, der erste Post. [thoughtful] Ungewohntes fühlt sich fast immer komisch an. Das sagt dir, dass es neu ist – nicht, dass es falsch ist. Wer jedes komische Gefühl als Urteil liest, bleibt für immer im Bekannten. [curious] Was hast du abgebrochen, nur weil es sich am Anfang falsch anfühlte?",
+   "stil": "tusche",
+   "tag": 4,
+   "tiktok_hashtags": [
+    "#mindset",
+    "#motivation",
+    "#bauchgefuehl"
+   ],
+   "tiktok_text": "Komisch heißt nicht falsch. Mindset, Motivation.",
+   "wortzahl": 72,
+   "youtube_beschreibung": "Warum ein ungewohntes Gefühl kein Urteil über ein Vorhaben ist. Denkfehler aus „Der eigene Ratgeber“.",
+   "youtube_titel": "„Fühlt sich falsch an, also ist es falsch“?"
+  },
+  {
+   "angepinnter_kommentar": "Ziele setzen oder einfach machen – was bringt dich weiter?",
+   "buchhinweis": true,
+   "einheit_id": "E-207",
+   "endkarte": true,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "Schmeiß deine Ziele nicht weg. Sie funktionieren.",
+   "id": "C03-T05-V",
+   "instagram_caption": "Ziele loslassen ist gerade in Mode. Die Forschung zeigt: Konkrete, anspruchsvolle Ziele steigern die Leistung zuverlässig. Was oft fehlt, ist der richtige Bezugspunkt. Woran misst du deinen Fortschritt?",
+   "instagram_hashtags": [
+    "#ziele",
+    "#motivation",
+    "#psychologie",
+    "#forschung",
+    "#mindset"
+   ],
+   "laenge": "lang",
+   "plattformen": [
+    "youtube",
+    "instagram"
+   ],
+   "pruefung": 86,
+   "quelle": "Locke, E. A., & Latham, G. P. (2002). Building a practically useful theory of goal setting and task motivation",
+   "serie": "Tiefer",
+   "serie_nummer": 9,
+   "sprechtext": "[confident] Schmeiß deine Ziele nicht weg. Sie funktionieren. Das Problem liegt woanders. Im Moment hört man oft: Ziele machen unglücklich, lass sie einfach los. [thoughtful] Die Forschung sieht das anders. Edwin Locke und Gary Latham haben über Jahrzehnte Hunderte Untersuchungen zusammengetragen. Ihr Ergebnis ist ziemlich eindeutig. Konkrete und anspruchsvolle Ziele steigern die Leistung. Und zwar verlässlicher als ein vages „Ich gebe mein Bestes“. Wer sich vornimmt, zehn Klimmzüge zu schaffen, trainiert anders als jemand, der nur fitter werden will. Und wer ein konkretes Sparziel hat, kauft anders ein als jemand, der einfach mehr haben will. Warum fühlen sich Ziele dann manchmal so leer an? Weil oft nicht das Ziel fehlt, sondern der richtige Bezugspunkt. Du misst dich nur am fernen Ende und nie an dem, was schon passiert ist. [warmly] Behalte das Ziel. Aber miss deinen Weg auch an deinem eigenen Anfang. [curious] Woran misst du gerade deinen Fortschritt?",
+   "stil": "tusche",
+   "tag": 5,
+   "tiktok_hashtags": [
+    "#ziele",
+    "#motivation",
+    "#psychologie"
+   ],
+   "tiktok_text": "Ziele funktionieren – wenn der Bezugspunkt stimmt. Ziele, Motivation.",
+   "wortzahl": 145,
+   "youtube_beschreibung": "Was die Zielsetzungsforschung von Locke und Latham zeigt und warum Ziele sich trotzdem leer anfühlen können. Quelle: Locke & Latham (2002). Aus „Der eigene Ratgeber“.",
+   "youtube_titel": "Schmeiß deine Ziele nicht weg – sie funktionieren"
+  },
+  {
+   "angepinnter_kommentar": "Wie redest du mit dir, wenn etwas nicht klappt?",
+   "buchhinweis": false,
+   "einheit_id": "E-090",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "Sag „müde“, nicht „zu schwach“.",
+   "id": "C03-T06-V",
+   "instagram_caption": "Ein müder Tag ist eine Beschreibung. „Ich bin zu schwach“ ist ein Urteil über dich. Mit dem einen kannst du arbeiten, mit dem anderen nicht. Welchen Satz sagst du dir öfter?",
+   "instagram_hashtags": [
+    "#mindset",
+    "#selbstgespraech",
+    "#motivation",
+    "#selbstwert"
+   ],
+   "laenge": "kurz",
+   "plattformen": [
+    "tiktok",
+    "instagram"
+   ],
+   "pruefung": 80,
+   "quelle": "",
+   "serie": "Klartext",
+   "serie_nummer": 9,
+   "sprechtext": "[confident] Sag „müde“, nicht „zu schwach“. Das ist mehr als ein anderes Wort. [thoughtful] „Heute war ich zu müde zum Anfangen“ ist eine Beschreibung. Damit kannst du etwas machen. „Ich bin einfach zu schwach dafür“ ist ein Urteil über dich als ganzen Menschen. Das dreht sich nur im Kreis. [curious] Welchen Satz sagst du dir öfter?",
+   "stil": "himmel",
+   "tag": 6,
+   "tiktok_hashtags": [
+    "#mindset",
+    "#motivation",
+    "#selbstgespraech"
+   ],
+   "tiktok_text": "Beschreiben statt verurteilen. Mindset, Motivation.",
+   "wortzahl": 53,
+   "youtube_beschreibung": "Warum eine Beschreibung weiterhilft und ein Urteil über dich nicht. Klartext aus „Der eigene Ratgeber“.",
+   "youtube_titel": "Sag „müde“, nicht „zu schwach“"
+  },
+  {
+   "angepinnter_kommentar": "Wann hast du zuletzt eine vorbildliche statt einer ehrlichen Antwort gegeben?",
+   "buchhinweis": true,
+   "einheit_id": "E-031",
+   "endkarte": false,
+   "folien": [
+    "Ein ehrlicher Wunsch lässt sich untersuchen. Mit einer vorbildlichen Antwort, die du selbst nicht glaubst, kommst du nicht weiter.",
+    "„Mir geht es nicht ums Geld.“ „Ich mache das nur für mich.“ Welche vorbildliche Antwort gibst du, obwohl sie nicht stimmt?",
+    "Aus: Der eigene Ratgeber"
+   ],
+   "format": "karussell",
+   "freigegeben": true,
+   "hook": "Ein ehrlicher Wunsch lässt sich untersuchen. Mit einer vorbildlichen Antwort, die du selbst nicht glaubst, kommst du nicht weiter.",
+   "id": "C03-T07-K",
+   "instagram_caption": "Vorbildliche Antworten klingen gut, bringen dich aber nicht weiter. Nur ein ehrlicher Wunsch lässt sich untersuchen. Welche vorbildliche Antwort gibst du, obwohl sie nicht stimmt?",
+   "instagram_hashtags": [
+    "#ehrlichkeit",
+    "#ziele",
+    "#zitate",
+    "#mindset"
+   ],
+   "laenge": "karussell",
+   "plattformen": [
+    "instagram"
+   ],
+   "pruefung": 81,
+   "quelle": "",
+   "serie": "Ein Satz",
+   "serie_nummer": 6,
+   "sprechtext": "",
+   "stil": "himmel",
+   "tag": 7,
+   "tiktok_hashtags": [
+    "#ziele",
+    "#ehrlichkeit",
+    "#mindset"
+   ],
+   "tiktok_text": "Ehrlich ist besser als vorbildlich. Ziele, Ehrlichkeit.",
+   "wortzahl": 44,
+   "youtube_beschreibung": "Ein Satz aus „Der eigene Ratgeber“ über ehrliche Wünsche.",
+   "youtube_titel": "Ehrlich statt vorbildlich"
+  },
+  {
+   "angepinnter_kommentar": "Kann man sich aussuchen, welchen Gedanken man folgt?",
+   "buchhinweis": false,
+   "einheit_id": "E-087",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Die Seele wird von ihren Gedanken gefärbt.“",
+   "id": "C03-T07-V",
+   "instagram_caption": "Marc Aurel: Die Seele wird von ihren Gedanken gefärbt. Es geht nicht darum, keine schlechten Gedanken zu haben – sondern zu wählen, welchen du folgst. Welcher hat heute abgefärbt?",
+   "instagram_hashtags": [
+    "#marcaurel",
+    "#stoizismus",
+    "#zitate",
+    "#gedanken",
+    "#mindset"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "youtube",
+    "instagram"
+   ],
+   "pruefung": 83,
+   "quelle": "Marc Aurel: Selbstbetrachtungen V,16, sinngemäß übersetzt",
+   "serie": "Zitat",
+   "serie_nummer": 7,
+   "sprechtext": "[serious] „Die Seele wird von ihren Gedanken gefärbt.“ [thoughtful] Das notierte Marc Aurel – ein römischer Kaiser, der seine Gedanken nur für sich selbst aufschrieb. Daraus folgt nicht, dass du nur noch gute Gedanken haben musst. Das schafft niemand. Es geht darum, zu wählen, auf welche Gedanken du dich konzentrierst. Und nach welchen du handelst. [warmly] Schlechte Gedanken kommen trotzdem. Die Farbe des Tages bestimmen sie nur, wenn du ihnen folgst. [curious] Welcher Gedanke hat heute am meisten abgefärbt?",
+   "stil": "tusche",
+   "tag": 7,
+   "tiktok_hashtags": [
+    "#mindset",
+    "#stoizismus",
+    "#gedanken"
+   ],
+   "tiktok_text": "Gedanken färben ab. Du wählst, welche. Mindset, Stoizismus.",
+   "wortzahl": 74,
+   "youtube_beschreibung": "Ein Gedanke aus Marc Aurels Selbstbetrachtungen und warum es nicht um gute Gedanken, sondern um die Wahl geht. Aus „Der eigene Ratgeber“.",
+   "youtube_titel": "Marc Aurel: Gedanken färben die Seele",
+   "zitat_lauter": true,
+   "zitat_von": "Marc Aurel"
+  },
+  {
+   "angepinnter_kommentar": "Zweifel vor oder nach dem Versuch – welche zählen?",
+   "buchhinweis": false,
+   "einheit_id": "E-078",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Aller Anfang ist schwer.“",
+   "id": "C03-T08-V",
+   "instagram_caption": "Aller Anfang ist schwer – und Zweifel vor dem ersten Versuch sind nur Vermutungen. Erst Erfahrung macht aus ihnen Wissen. Welchen Zweifel hast du nie überprüft?",
+   "instagram_hashtags": [
+    "#motivation",
+    "#sprichwort",
+    "#anfangen",
+    "#mindset"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pruefung": 85,
+   "quelle": "",
+   "serie": "Sprichwort",
+   "serie_nummer": 4,
+   "sprechtext": "[serious] „Aller Anfang ist schwer.“ [confident] Und genau deshalb solltest du deinen Zweifeln am Anfang nicht zu viel glauben. „Das ist nichts für mich“, sagst du, bevor du es überhaupt versucht hast. [thoughtful] Aber Zweifel brauchen einen Bezugspunkt. Vor dem ersten Versuch hast du keinen, nur eine Vermutung. Ein Zweifel nach drei echten Versuchen ist etwas ganz anderes als einer davor. [curious] Welchen Zweifel hast du noch nie überprüft?",
+   "stil": "tusche",
+   "tag": 8,
+   "tiktok_hashtags": [
+    "#motivation",
+    "#anfangen",
+    "#sprichwort"
+   ],
+   "tiktok_text": "Zweifel vorher sind nur Vermutungen. Motivation, Anfangen.",
+   "wortzahl": 65,
+   "youtube_beschreibung": "Ein bekanntes Sprichwort und warum Zweifel vor dem ersten Versuch keinen Bezugspunkt haben. Aus „Der eigene Ratgeber“.",
+   "youtube_titel": "„Aller Anfang ist schwer“ – und deine Zweifel?",
+   "zitat_lauter": true,
+   "zitat_von": "Sprichwort"
+  },
+  {
+   "angepinnter_kommentar": "Viele Likes oder ein ehrliches Gespräch – was ist dir mehr wert?",
+   "buchhinweis": false,
+   "einheit_id": "E-026",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "Applaus von allen – oder fünf Minuten Zuhören?",
+   "id": "C03-T09-V",
+   "instagram_caption": "Bewundert werden von vielen oder ernst genommen von einem Menschen? Wer genau benennt, was er sucht, findet passendere Antworten. Von wem willst du gesehen werden?",
+   "instagram_hashtags": [
+    "#anerkennung",
+    "#socialmedia",
+    "#mindset",
+    "#beziehungen"
+   ],
+   "laenge": "kurz",
+   "plattformen": [
+    "tiktok",
+    "instagram"
+   ],
+   "pruefung": 81,
+   "quelle": "",
+   "serie": "Eine Frage",
+   "serie_nummer": 7,
+   "sprechtext": "[confident] Applaus von allen – oder fünf Minuten Zuhören? Das ist nicht dasselbe. [thoughtful] „Anerkennung“ ist ein großes Wort. Wer genauer hinsieht, merkt oft: Gemeint ist eine bestimmte Person, die einem wirklich zuhört. Dafür braucht es keine Million Follower. [curious] Von wem willst du eigentlich gesehen werden?",
+   "stil": "himmel",
+   "tag": 9,
+   "tiktok_hashtags": [
+    "#anerkennung",
+    "#socialmedia",
+    "#mindset"
+   ],
+   "tiktok_text": "Gesehen werden – von wem eigentlich? Anerkennung, Social Media.",
+   "wortzahl": 43,
+   "youtube_beschreibung": "Eine Frage dazu, welche Anerkennung du eigentlich suchst. Aus „Der eigene Ratgeber“.",
+   "youtube_titel": "Applaus von allen oder fünf Minuten Zuhören?"
+  },
+  {
+   "angepinnter_kommentar": "Gedanken wegdrücken oder zuhören – was hilft dir?",
+   "buchhinweis": true,
+   "einheit_id": "E-093",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Deinen schlechten Gedanken darfst du zuhören. Das Steuer gibst du ihnen nicht.“",
+   "id": "C03-T10-V",
+   "instagram_caption": "Ein Satz aus dem Buch: Deinen schlechten Gedanken darfst du zuhören. Das Steuer gibst du ihnen nicht. Was sagt deine Stimme im Kopf am häufigsten?",
+   "instagram_hashtags": [
+    "#gedanken",
+    "#mindset",
+    "#zitate",
+    "#kopfkino"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "youtube",
+    "instagram"
+   ],
+   "pruefung": 82,
+   "quelle": "",
+   "serie": "Innehalten",
+   "serie_nummer": 5,
+   "sprechtext": "[serious] „Deinen schlechten Gedanken darfst du zuhören. Das Steuer gibst du ihnen nicht.“ [thoughtful] Der Satz aus dem Buch nimmt etwas Druck raus. Du musst die Stimme im Kopf nicht zum Schweigen bringen. Wegdrücken macht sie meistens nur lauter. [warmly] Hör zu, was sie sagt. Und dann entscheide selbst, wohin du fährst. [curious] Was sagt deine Stimme im Kopf am häufigsten?",
+   "stil": "himmel",
+   "tag": 10,
+   "tiktok_hashtags": [
+    "#mindset",
+    "#gedanken",
+    "#kopfkino"
+   ],
+   "tiktok_text": "Zuhören ja, Steuer nein. Mindset, Gedanken.",
+   "wortzahl": 57,
+   "youtube_beschreibung": "Ein Satz zum Innehalten aus „Der eigene Ratgeber“ über schlechte Gedanken.",
+   "youtube_titel": "Zuhören ja – das Steuer nicht",
+   "zitat_lauter": true,
+   "zitat_von": "Der eigene Ratgeber"
+  },
+  {
+   "angepinnter_kommentar": "Offen halten oder festlegen – was macht dich zufriedener?",
+   "buchhinweis": true,
+   "einheit_id": "E-199",
+   "endkarte": false,
+   "folien": [
+    "Wer seine Wahl noch ändern kann, ist mit ihr weniger zufrieden.",
+    "Die Annahme: Ein Rückgaberecht macht entspannter. Man kann ja noch tauschen.",
+    "Das Experiment: Teilnehmende wählten ein Foto aus. Die einen konnten ihre Wahl später noch ändern, die anderen nicht.",
+    "Der Befund: Wer noch ändern konnte, mochte das gewählte Foto danach weniger. Das hatten die Teilnehmenden selbst nicht erwartet.",
+    "Und trotzdem: Die meisten wollten lieber die Variante, bei der sie noch ändern konnten.",
+    "Die Grenze: Es ging um eine kleine Wahl im Experiment. Wichtige Entscheidungen offen zu halten kann trotzdem sinnvoll sein.",
+    "Für dich heißt das: Offenheit hat einen Preis, den man beim Wählen nicht merkt. Was hältst du dir offen, obwohl es dich unzufrieden macht?",
+    "Quelle: Gilbert & Ebert (2002), Decisions and revisions: The affective forecasting of changeable outcomes"
+   ],
+   "format": "karussell",
+   "freigegeben": true,
+   "hook": "Wer seine Wahl noch ändern kann, ist mit ihr weniger zufrieden.",
+   "id": "C03-T11-K",
+   "instagram_caption": "Wer eine Wahl noch ändern kann, ist mit ihr weniger zufrieden – und will trotzdem lieber die offene Variante. Was hältst du dir offen, obwohl es dich unzufrieden macht?",
+   "instagram_hashtags": [
+    "#entscheidungen",
+    "#psychologie",
+    "#forschung",
+    "#studie",
+    "#mindset"
+   ],
+   "laenge": "karussell",
+   "plattformen": [
+    "instagram"
+   ],
+   "pruefung": 84,
+   "quelle": "Gilbert, D. T., & Ebert, J. E. J. (2002). Decisions and revisions: The affective forecasting of changeable outcomes",
+   "serie": "Studie sagt",
+   "serie_nummer": 9,
+   "sprechtext": "",
+   "stil": "klar",
+   "tag": 11,
+   "tiktok_hashtags": [
+    "#entscheidungen",
+    "#psychologie",
+    "#forschung"
+   ],
+   "tiktok_text": "Rückgaberecht macht unzufriedener. Entscheidungen, Psychologie.",
+   "wortzahl": 130,
+   "youtube_beschreibung": "Ein Experiment zu umkehrbaren Entscheidungen. Quelle: Gilbert & Ebert (2002).",
+   "youtube_titel": "Macht ein Rückgaberecht unzufriedener?"
+  },
+  {
+   "angepinnter_kommentar": "Würden wirklich alle machen, was einfach ist?",
+   "buchhinweis": false,
+   "einheit_id": "E-059",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Wenn es so einfach wäre, würden es alle machen.“",
+   "id": "C03-T11-V",
+   "instagram_caption": "„Wenn es so einfach wäre, würden es alle machen“ – klingt klug, stimmt aber nicht. Viele hilfreiche Dinge sind einfach und werden trotzdem nicht umgesetzt. Welche Idee hast du so abgehakt?",
+   "instagram_hashtags": [
+    "#mindset",
+    "#gewohnheiten",
+    "#motivation",
+    "#denkfehler"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pruefung": 84,
+   "quelle": "",
+   "serie": "Denkfehler",
+   "serie_nummer": 13,
+   "sprechtext": "[confident] „Wenn es so einfach wäre, würden es alle machen.“ Dieser Satz beendet erstaunlich viele gute Ideen. Früher schlafen gehen, das Handy weglegen, einmal pro Woche Freunde treffen. [thoughtful] Der Satz tut so, als würden alle Menschen alles umsetzen, was ihnen hilft. Das tun sie aber nicht. Verwirfst du eine Idee, weil andere sie nicht leben, entscheidet fremdes Verhalten über dein Denken. [curious] Welche einfache Idee hast du so schon abgehakt?",
+   "stil": "tusche",
+   "tag": 11,
+   "tiktok_hashtags": [
+    "#mindset",
+    "#gewohnheiten",
+    "#motivation"
+   ],
+   "tiktok_text": "Einfach heißt nicht, dass es jeder macht. Mindset, Gewohnheiten.",
+   "wortzahl": 68,
+   "youtube_beschreibung": "Warum das Verhalten anderer kein Beweis gegen eine einfache Idee ist. Denkfehler aus „Der eigene Ratgeber“.",
+   "youtube_titel": "„Wenn es so einfach wäre, würden es alle machen“"
+  },
+  {
+   "angepinnter_kommentar": "Braucht man die harte innere Stimme?",
+   "buchhinweis": true,
+   "einheit_id": "E-251",
+   "endkarte": true,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "Dich fertigzumachen macht dich nicht besser.",
+   "id": "C03-T12-V",
+   "instagram_caption": "Die harte innere Stimme gilt als Antrieb. Eine Studie zeigt: Wer verständnisvoll mit eigenen Fehlern umgeht, arbeitet sogar mehr an sich. Wie redest du mit dir nach einem Fehler?",
+   "instagram_hashtags": [
+    "#mindset",
+    "#psychologie",
+    "#selbstwert",
+    "#forschung",
+    "#motivation"
+   ],
+   "laenge": "lang",
+   "plattformen": [
+    "youtube",
+    "instagram"
+   ],
+   "pruefung": 86,
+   "quelle": "Breines, J. G., & Chen, S. (2012). Self-compassion increases self-improvement motivation",
+   "serie": "Tiefer",
+   "serie_nummer": 10,
+   "sprechtext": "[confident] Dich fertigzumachen macht dich nicht besser. Im Gegenteil. Viele glauben, sie brauchen die harte innere Stimme. „Reiß dich zusammen, das war peinlich“ – sonst würden sie ja nachlassen. Wer nach einem Fehler freundlich mit sich redet, wirkt schnell bequem. [thoughtful] Die Forschung hat genau das getestet. Juliana Breines und Serena Chen haben 2012 Menschen nach einer eigenen Schwäche oder einem Fehler gefragt. Ein Teil sollte verständnisvoll darüber nachdenken, wie mit einem guten Freund. Ein anderer Teil bekam eine Stärkung des Selbstwerts, eine dritte Gruppe nichts davon. Das Ergebnis: Die verständnisvolle Gruppe war motivierter, an sich zu arbeiten. In einer Studie lernte sie vor einem zweiten Test sogar länger. Wer sich für eine Schwäche nicht fertigmacht, arbeitet also nicht weniger daran. In diesen Untersuchungen arbeitete er mehr. [warmly] Ehrlich bleiben, ja. Aber du darfst mit dir reden wie mit jemandem, dem du helfen willst. [curious] Wie redest du mit dir nach einem Fehler?",
+   "stil": "tusche",
+   "tag": 12,
+   "tiktok_hashtags": [
+    "#mindset",
+    "#psychologie",
+    "#selbstwert"
+   ],
+   "tiktok_text": "Härter zu dir sein macht dich nicht besser. Mindset, Psychologie.",
+   "wortzahl": 148,
+   "youtube_beschreibung": "Was eine Studie von Breines und Chen über Selbstmitgefühl und Motivation zeigt. Quelle: Breines & Chen (2012). Aus „Der eigene Ratgeber“.",
+   "youtube_titel": "Dich fertigzumachen macht dich nicht besser"
+  },
+  {
+   "angepinnter_kommentar": "Durchziehen oder neu entscheiden – was ist stärker?",
+   "buchhinweis": false,
+   "einheit_id": "E-164",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Wer A sagt, muss auch B sagen.“",
+   "id": "C03-T13-V",
+   "instagram_caption": "Wer A sagt, muss auch B sagen? Nicht immer. Wenn eine Erfahrung deine Entscheidung verändert, musst du dein früheres Ich nicht verurteilen. Welches A musst du nicht mehr zu Ende sagen?",
+   "instagram_hashtags": [
+    "#entscheidungen",
+    "#sprichwort",
+    "#leben",
+    "#mindset"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pruefung": 85,
+   "quelle": "",
+   "serie": "Sprichwort",
+   "serie_nummer": 5,
+   "sprechtext": "[serious] „Wer A sagt, muss auch B sagen.“ [confident] Muss er nicht immer. Du hast mit dem Studium angefangen, den Verein gewählt, dich für eine Stadt entschieden. Und dann merkst du: Es passt nicht mehr. [thoughtful] Das heißt nicht, dass dein früheres Ich dumm war. Du hattest Gründe. Jetzt ist etwas hinzugekommen. [warmly] Neu entscheiden ist kein Verrat an dir. Es ist das, was eine neue Erfahrung möglich macht. [curious] Welches A musst du nicht mehr zu Ende sagen?",
+   "stil": "tusche",
+   "tag": 13,
+   "tiktok_hashtags": [
+    "#entscheidungen",
+    "#leben",
+    "#sprichwort"
+   ],
+   "tiktok_text": "Du darfst neu entscheiden. Entscheidungen, Leben.",
+   "wortzahl": 74,
+   "youtube_beschreibung": "Ein bekanntes Sprichwort und warum du neu entscheiden darfst, ohne dein früheres Ich zu verurteilen. Aus „Der eigene Ratgeber“.",
+   "youtube_titel": "„Wer A sagt, muss auch B sagen“ – wirklich?",
+   "zitat_lauter": true,
+   "zitat_von": "Sprichwort"
+  },
+  {
+   "angepinnter_kommentar": "Kann man zufrieden sein, wenn ein Bereich nicht läuft?",
+   "buchhinweis": false,
+   "einheit_id": "E-136",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "Ein Bereich läuft schlecht. Nicht dein Leben.",
+   "id": "C03-T14-V",
+   "instagram_caption": "Wenn ein Bereich hakt, färbt das schnell auf alles ab. Dabei darfst du mit dem Rest trotzdem zufrieden sein. Was läuft gerade gut, obwohl etwas anderes hakt?",
+   "instagram_hashtags": [
+    "#leben",
+    "#zufriedenheit",
+    "#mindset",
+    "#alltag"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "tiktok",
+    "instagram"
+   ],
+   "pruefung": 82,
+   "quelle": "",
+   "serie": "Klartext",
+   "serie_nummer": 10,
+   "sprechtext": "[confident] Ein Bereich läuft schlecht. Nicht dein Leben. Auch wenn es sich abends genau so anfühlt. Der Job nervt, und plötzlich wirkt alles grau: das Training, die Freunde, die Wohnung. [thoughtful] Unzufrieden mit einem Bereich zu sein ist etwas anderes, als überhaupt nicht zufrieden sein zu dürfen. [warmly] Du kannst am Job arbeiten und den Rest trotzdem gut finden. [curious] Was läuft bei dir gerade gut, obwohl etwas anderes hakt?",
+   "stil": "himmel",
+   "tag": 14,
+   "tiktok_hashtags": [
+    "#leben",
+    "#mindset",
+    "#zufriedenheit"
+   ],
+   "tiktok_text": "Ein Bereich ist nicht alles. Leben, Mindset.",
+   "wortzahl": 66,
+   "youtube_beschreibung": "Warum Unzufriedenheit in einem Bereich nicht das ganze Leben entwerten muss. Klartext aus „Der eigene Ratgeber“.",
+   "youtube_titel": "Ein Bereich läuft schlecht. Nicht dein Leben."
+  },
+  {
+   "angepinnter_kommentar": "Darf man sich freuen, bevor das Ziel erreicht ist?",
+   "buchhinweis": true,
+   "einheit_id": "E-068",
+   "endkarte": false,
+   "folien": [
+    "Du brauchst das gute Gefühl nicht aufzuschieben, um deine Ernsthaftigkeit zu beweisen.",
+    "Erst wenn alles geschafft ist, darfst du dich freuen? Wofür hebst du dir die Freude gerade auf?",
+    "Aus: Der eigene Ratgeber"
+   ],
+   "format": "karussell",
+   "freigegeben": true,
+   "hook": "Du brauchst das gute Gefühl nicht aufzuschieben, um deine Ernsthaftigkeit zu beweisen.",
+   "id": "C03-T15-K",
+   "instagram_caption": "Ernsthaft zu sein heißt nicht, die Freude aufzuschieben, bis alles geschafft ist. Wofür hebst du dir die Freude gerade auf?",
+   "instagram_hashtags": [
+    "#motivation",
+    "#freude",
+    "#zitate",
+    "#mindset"
+   ],
+   "laenge": "karussell",
+   "plattformen": [
+    "instagram"
+   ],
+   "pruefung": 80,
+   "quelle": "",
+   "serie": "Ein Satz",
+   "serie_nummer": 7,
+   "sprechtext": "",
+   "stil": "himmel",
+   "tag": 15,
+   "tiktok_hashtags": [
+    "#motivation",
+    "#leben",
+    "#freude"
+   ],
+   "tiktok_text": "Freude muss nicht warten. Motivation, Leben.",
+   "wortzahl": 33,
+   "youtube_beschreibung": "Ein Satz aus „Der eigene Ratgeber“ über Ernsthaftigkeit und Freude.",
+   "youtube_titel": "Freude muss nicht warten"
+  },
+  {
+   "angepinnter_kommentar": "Kennst du die Bedürfnisse hinter deinen Zielen?",
+   "buchhinweis": false,
+   "einheit_id": "E-013",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Ein Leben ohne Selbstprüfung ist nicht lebenswert.“",
+   "id": "C03-T15-V",
+   "instagram_caption": "Sokrates: Ein Leben ohne Selbstprüfung ist nicht lebenswert. Im Kleinen heißt das: einen Wunsch fragen, was eigentlich dahintersteckt. Welcher Wunsch hätte diese Prüfung verdient?",
+   "instagram_hashtags": [
+    "#sokrates",
+    "#philosophie",
+    "#zitate",
+    "#ziele",
+    "#mindset"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "youtube",
+    "instagram"
+   ],
+   "pruefung": 83,
+   "quelle": "Platon: Apologie des Sokrates 38a, übersetzt",
+   "serie": "Zitat",
+   "serie_nummer": 8,
+   "sprechtext": "[serious] „Ein Leben ohne Selbstprüfung ist nicht lebenswert.“ [thoughtful] So lässt Platon Sokrates vor Gericht sprechen. Das klingt groß, lässt sich aber ganz klein anwenden. Nimm einen Wunsch, zum Beispiel die eigene Wohnung. Frag dich, was du dir darin genau vorstellst. Dann, was du dabei erleben willst. Und dann, welches Bedürfnis dahintersteckt: Ruhe, Freiheit, endlich eigene Regeln. [warmly] So wird aus einem vagen Wunsch etwas, das du verstehst. [curious] Welcher Wunsch von dir hätte so eine Prüfung verdient?",
+   "stil": "tusche",
+   "tag": 15,
+   "tiktok_hashtags": [
+    "#philosophie",
+    "#ziele",
+    "#sokrates"
+   ],
+   "tiktok_text": "Frag deinen Wunsch, was er eigentlich will. Philosophie, Ziele.",
+   "wortzahl": 74,
+   "youtube_beschreibung": "Ein berühmter Satz aus Platons Apologie und wie man ihn auf einen einzelnen Wunsch anwendet. Aus „Der eigene Ratgeber“.",
+   "youtube_titel": "Sokrates: Ein Leben ohne Selbstprüfung",
+   "zitat_lauter": true,
+   "zitat_von": "Sokrates"
+  },
+  {
+   "angepinnter_kommentar": "Hättest du den Mut, etwas zu machen, das keiner macht?",
+   "buchhinweis": false,
+   "einheit_id": "E-060",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "Dass es keiner macht, ist kein Gegenargument.",
+   "id": "C03-T16-V",
+   "instagram_caption": "Dass niemand etwas macht, sagt nichts darüber, ob es für dich passt. Sonst entscheidet fremdes Verhalten über dein Denken. Welche Idee hast du deshalb verworfen?",
+   "instagram_hashtags": [
+    "#mindset",
+    "#leben",
+    "#mut",
+    "#entscheidungen"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "tiktok",
+    "instagram"
+   ],
+   "pruefung": 80,
+   "quelle": "",
+   "serie": "Unbequem",
+   "serie_nummer": 16,
+   "sprechtext": "[confident] Dass es keiner macht, ist kein Gegenargument. Es ist nur eine Beobachtung. Du hast eine Idee für dein Leben: weniger arbeiten, anders wohnen, etwas Eigenes anfangen. Und der erste Gedanke ist: Das macht doch niemand. [thoughtful] Damit musst du die Idee gar nicht mehr prüfen. Das Verhalten der anderen hat schon entschieden, was für dich denkbar ist. [curious] Welche Idee hast du verworfen, nur weil sie keiner lebt?",
+   "stil": "tusche",
+   "tag": 16,
+   "tiktok_hashtags": [
+    "#mindset",
+    "#leben",
+    "#mut"
+   ],
+   "tiktok_text": "Keiner macht es? Prüf es trotzdem. Mindset, Leben.",
+   "wortzahl": 66,
+   "youtube_beschreibung": "Warum das Verhalten anderer nicht entscheiden sollte, was für dich denkbar ist. Aus „Der eigene Ratgeber“.",
+   "youtube_titel": "Dass es keiner macht, ist kein Gegenargument"
+  },
+  {
+   "angepinnter_kommentar": "Wie viel Freizeit ist für dich genug?",
+   "buchhinweis": false,
+   "einheit_id": "E-132",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "Zwei freie Abende. Plötzlich zu wenig?",
+   "id": "C03-T17-V",
+   "instagram_caption": "Ein freier Abend mehr wäre schön. Aber deine zwei werden nicht schlechter, weil jemand anders vier hat. Was ist für dich genug – und woher weißt du das?",
+   "instagram_hashtags": [
+    "#vergleich",
+    "#genug",
+    "#leben",
+    "#mindset"
+   ],
+   "laenge": "kurz",
+   "plattformen": [
+    "tiktok",
+    "instagram"
+   ],
+   "pruefung": 81,
+   "quelle": "",
+   "serie": "Eine Frage",
+   "serie_nummer": 8,
+   "sprechtext": "[confident] Zwei freie Abende. Plötzlich zu wenig? Nur weil der Kumpel jetzt vier hat. [thoughtful] Ein dritter Abend wäre schön. Aber die ersten beiden werden nicht schlechter, nur weil jemand anders mehr hat. Wer weiß, was für ihn genug ist, muss nicht die Abende anderer zählen. [curious] Was ist für dich eigentlich genug?",
+   "stil": "himmel",
+   "tag": 17,
+   "tiktok_hashtags": [
+    "#vergleich",
+    "#leben",
+    "#genug"
+   ],
+   "tiktok_text": "Genug ist genug – auch wenn andere mehr haben. Vergleich, Leben.",
+   "wortzahl": 50,
+   "youtube_beschreibung": "Eine Frage zum eigenen Genug und zum Vergleich mit anderen. Aus „Der eigene Ratgeber“.",
+   "youtube_titel": "Zwei freie Abende – plötzlich zu wenig?"
+  },
+  {
+   "angepinnter_kommentar": "Fleiß oder Methode – was bringt dich weiter?",
+   "buchhinweis": false,
+   "einheit_id": "E-213",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Übung macht den Meister.“",
+   "id": "C03-T18-V",
+   "instagram_caption": "Übung macht den Meister – aber nur die Übung, die etwas bewirkt. Die Lernforschung nennt das wünschenswerte Schwierigkeiten. Was übst du gerade, ohne besser zu werden?",
+   "instagram_hashtags": [
+    "#lernen",
+    "#training",
+    "#sprichwort",
+    "#motivation",
+    "#forschung"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pruefung": 84,
+   "quelle": "Bjork, R. A., & Bjork, E. L. (2011). Making things hard on yourself, but in a good way",
+   "serie": "Sprichwort",
+   "serie_nummer": 6,
+   "sprechtext": "[serious] „Übung macht den Meister.“ [confident] Aber nur die Übung, die etwas bewirkt. Du kannst jeden Tag dasselbe Lied auf der Gitarre spielen und wirst trotzdem nicht besser. [thoughtful] Die Lernforschung kennt das Gegenteil: Manche Schwierigkeiten fühlen sich schlechter an, bringen auf Dauer aber mehr. Sich selbst abfragen statt nur nachlesen. Mischen statt immer dasselbe. Die Frage ist also nicht, ob es anstrengend ist. Sondern ob die Anstrengung etwas bewirkt. [curious] Was übst du gerade, ohne besser zu werden?",
+   "stil": "tusche",
+   "tag": 18,
+   "tiktok_hashtags": [
+    "#lernen",
+    "#training",
+    "#sprichwort"
+   ],
+   "tiktok_text": "Nicht jede Übung macht dich besser. Lernen, Training.",
+   "wortzahl": 75,
+   "youtube_beschreibung": "Ein Sprichwort und was die Lernforschung über wünschenswerte Schwierigkeiten sagt. Quelle: Bjork & Bjork (2011). Aus „Der eigene Ratgeber“.",
+   "youtube_titel": "„Übung macht den Meister“ – aber welche?",
+   "zitat_lauter": true,
+   "zitat_von": "Sprichwort"
+  },
+  {
+   "angepinnter_kommentar": "Planst du Vorsätze konkret oder eher spontan?",
+   "buchhinweis": true,
+   "einheit_id": "E-217",
+   "endkarte": false,
+   "folien": [
+    "„Wenn X, dann Y“ – ein Satz, der Vorsätze messbar stärker macht.",
+    "Die Annahme: Wer ein Ziel wirklich will, setzt es auch um. Es kommt nur auf den Willen an.",
+    "Der Befund: Eine Auswertung von 94 Studien untersuchte Vorsätze der Form „Wenn Situation X eintritt, dann tue ich Y“.",
+    "Solche Vorsätze hatten einen mittleren bis großen Effekt darauf, ob Menschen ihre Ziele erreichten.",
+    "Der Grund: Eine konkrete Gelegenheit ist im Voraus mit einer Handlung verknüpft. Im Alltag muss nicht mehr neu entschieden werden.",
+    "Die Grenze: Es ist ein Durchschnitt über viele Studien. Bei dir kann es anders wirken – und es ersetzt nicht das Ziel selbst.",
+    "Für dich heißt das: Nicht nur was, sondern wann und wo. Welche Situation könnte dein „Wenn“ sein?",
+    "Quelle: Gollwitzer & Sheeran (2006), Implementation intentions and goal achievement"
+   ],
+   "format": "karussell",
+   "freigegeben": true,
+   "hook": "„Wenn X, dann Y“ – ein Satz, der Vorsätze messbar stärker macht.",
+   "id": "C03-T19-K",
+   "instagram_caption": "Eine Auswertung von 94 Studien zeigt: Vorsätze der Form „Wenn X, dann Y“ helfen messbar beim Erreichen von Zielen. Welche Situation könnte dein „Wenn“ sein?",
+   "instagram_hashtags": [
+    "#ziele",
+    "#gewohnheiten",
+    "#forschung",
+    "#psychologie",
+    "#vorsaetze"
+   ],
+   "laenge": "karussell",
+   "plattformen": [
+    "instagram"
+   ],
+   "pruefung": 83,
+   "quelle": "Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes",
+   "serie": "Studie sagt",
+   "serie_nummer": 10,
+   "sprechtext": "",
+   "stil": "klar",
+   "tag": 19,
+   "tiktok_hashtags": [
+    "#ziele",
+    "#gewohnheiten",
+    "#forschung"
+   ],
+   "tiktok_text": "Wenn X, dann Y. Ziele, Gewohnheiten.",
+   "wortzahl": 133,
+   "youtube_beschreibung": "Was 94 Studien über konkrete Vorsätze zeigen. Quelle: Gollwitzer & Sheeran (2006).",
+   "youtube_titel": "Wenn-dann-Vorsätze: Was die Forschung sagt"
+  },
+  {
+   "angepinnter_kommentar": "Warum tun wir nicht, was wir uns vornehmen?",
+   "buchhinweis": true,
+   "einheit_id": "E-215",
+   "endkarte": true,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "Vorgenommen ist noch lange nicht getan.",
+   "id": "C03-T19-V",
+   "instagram_caption": "Eine Auswertung von 48 Experimenten zeigt: Selbst stark veränderte Absichten ändern das Verhalten nur wenig. Zwischen Wissen und Tun liegt eine echte Entfernung. Was nimmst du dir schon zum dritten Mal vor?",
+   "instagram_hashtags": [
+    "#motivation",
+    "#gewohnheiten",
+    "#psychologie",
+    "#vorsaetze",
+    "#forschung"
+   ],
+   "laenge": "lang",
+   "plattformen": [
+    "youtube",
+    "instagram"
+   ],
+   "pruefung": 86,
+   "quelle": "Webb, T. L., & Sheeran, P. (2006). Does changing behavioral intentions engender behavior change? A meta-analysis",
+   "serie": "Tiefer",
+   "serie_nummer": 11,
+   "sprechtext": "[confident] Vorgenommen ist noch lange nicht getan. Und das liegt nicht an fehlendem Wissen. Du weißt, dass du mehr schlafen solltest. Du weißt, wie man spart, wie man trainiert, wie man lernt. Und trotzdem sieht die nächste Woche aus wie die letzte. [thoughtful] Thomas Webb und Paschal Sheeran haben 2006 achtundvierzig Experimente zusammengefasst. In allen wurde die Absicht der Teilnehmenden verändert, zum Teil deutlich. Das Ergebnis: Selbst eine deutlich veränderte Absicht änderte das Verhalten im Schnitt nur wenig. Menschen nehmen sich etwas ernsthaft vor – und tun es messbar seltener, als sie glauben. Nicht aus Mangel an Information. Zwischen dem, was du weißt, und dem, was du tust, liegt eine echte Entfernung. [warmly] Das ist kein Charakterfehler. Es heißt nur: Noch ein Vorsatz bringt wenig. Ein erster kleiner Schritt bringt mehr. [curious] Was nimmst du dir schon zum dritten Mal vor?",
+   "stil": "tusche",
+   "tag": 19,
+   "tiktok_hashtags": [
+    "#motivation",
+    "#gewohnheiten",
+    "#psychologie"
+   ],
+   "tiktok_text": "Vorsätze allein ändern wenig. Motivation, Gewohnheiten.",
+   "wortzahl": 136,
+   "youtube_beschreibung": "Was die Forschung über die Lücke zwischen Absicht und Verhalten zeigt. Quelle: Webb & Sheeran (2006). Aus „Der eigene Ratgeber“.",
+   "youtube_titel": "Vorgenommen ist noch lange nicht getan"
+  },
+  {
+   "angepinnter_kommentar": "Braucht Veränderung Unzufriedenheit?",
+   "buchhinweis": false,
+   "einheit_id": "E-143",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "Du darfst ein Leben verbessern, das dir gefällt.",
+   "id": "C03-T20-V",
+   "instagram_caption": "Veränderung braucht keine Unzufriedenheit als Treibstoff. Du darfst ein Leben weitergestalten, das dir schon gefällt. Was würdest du ergänzen?",
+   "instagram_hashtags": [
+    "#mindset",
+    "#zufriedenheit",
+    "#motivation",
+    "#leben"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pruefung": 82,
+   "quelle": "",
+   "serie": "Klartext",
+   "serie_nummer": 11,
+   "sprechtext": "[confident] Du darfst ein Leben verbessern, das dir gefällt. Dafür musst du es nicht erst schlechtreden. Viele glauben, Veränderung braucht Unzufriedenheit als Treibstoff. Erst wenn alles nervt, geht es los. [thoughtful] Aber Entwicklung muss nicht auf dem Urteil beruhen, dass dein heutiges Leben nicht reicht. Du kannst etwas ergänzen, ohne das Vorhandene wegzuwerfen. [curious] Was würdest du ergänzen, wenn nichts kaputt sein müsste?",
+   "stil": "himmel",
+   "tag": 20,
+   "tiktok_hashtags": [
+    "#mindset",
+    "#motivation",
+    "#zufriedenheit"
+   ],
+   "tiktok_text": "Besser werden ohne schlechtreden. Mindset, Motivation.",
+   "wortzahl": 60,
+   "youtube_beschreibung": "Warum Entwicklung kein Urteil über das heutige Leben braucht. Klartext aus „Der eigene Ratgeber“.",
+   "youtube_titel": "Du darfst ein Leben verbessern, das dir gefällt"
+  },
+  {
+   "angepinnter_kommentar": "Weißt du, was für dich genug ist?",
+   "buchhinweis": false,
+   "einheit_id": "E-246",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Wem genug zu wenig ist, dem ist nichts genug.“",
+   "id": "C03-T21-V",
+   "instagram_caption": "Epikur: Wem genug zu wenig ist, dem ist nichts genug. Ein vages Genug verschiebt sich bei jedem Vergleich. Nur ein benanntes Genug lässt sich erreichen. Hast du deins aufgeschrieben?",
+   "instagram_hashtags": [
+    "#epikur",
+    "#philosophie",
+    "#zitate",
+    "#genug",
+    "#zufriedenheit"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "youtube",
+    "instagram"
+   ],
+   "pruefung": 84,
+   "quelle": "Epikur: Gnomologium Vaticanum 68, übersetzt",
+   "serie": "Zitat",
+   "serie_nummer": 9,
+   "sprechtext": "[serious] „Wem genug zu wenig ist, dem ist nichts genug.“ [thoughtful] Der Satz geht auf Epikur zurück, einen Philosophen, der lange als Genießer verschrien war. Er beschreibt ein Problem, das viele kennen. Du willst irgendwann genug haben, aber weißt nicht, wovon genau. So ein vages Genug kannst du nie erreichen, weil es sich mit jedem Vergleich verschiebt. [warmly] Erst wenn du benennst, was genug ist, kannst du merken, dass es erfüllt ist. [curious] Hast du dein Genug schon einmal aufgeschrieben?",
+   "stil": "tusche",
+   "tag": 21,
+   "tiktok_hashtags": [
+    "#genug",
+    "#zufriedenheit",
+    "#philosophie"
+   ],
+   "tiktok_text": "Ohne klares Genug reicht nie etwas. Geld, Zufriedenheit.",
+   "wortzahl": 76,
+   "youtube_beschreibung": "Ein Satz von Epikur und warum nur ein konkret benanntes Genug erfüllt werden kann. Keine Finanzberatung. Aus „Der eigene Ratgeber“.",
+   "youtube_titel": "Epikur: Wem genug zu wenig ist …",
+   "zitat_lauter": true,
+   "zitat_von": "Epikur"
+  },
+  {
+   "angepinnter_kommentar": "Bauchgefühl oder Angst – wie unterscheidest du das?",
+   "buchhinweis": false,
+   "einheit_id": "E-089",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Hör immer auf deine Zweifel.“",
+   "id": "C03-T22-V",
+   "instagram_caption": "Manche Zweifel sind Erfahrung und verdienen Gehör. Die meisten sind nur die vertraute Stimme, die sich bei allem Neuen meldet. Woran erkennst du den Unterschied?",
+   "instagram_hashtags": [
+    "#mindset",
+    "#zweifel",
+    "#mut",
+    "#denkfehler"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "tiktok",
+    "instagram"
+   ],
+   "pruefung": 82,
+   "quelle": "",
+   "serie": "Denkfehler",
+   "serie_nummer": 14,
+   "sprechtext": "[confident] „Hör immer auf deine Zweifel.“ Das klingt vorsichtig. Es ist aber nur die halbe Wahrheit. [thoughtful] Manche Zweifel enthalten echte Erfahrung. Du hast etwas schon dreimal versucht, und es hat nie gepasst. Die verdienen Gehör. Die meisten Zweifel sind aber nur die vertraute Stimme. Sie meldet sich jedes Mal, wenn etwas neu ist. Der Trick ist, beide auseinanderzuhalten. [curious] Ist dein letzter Zweifel Erfahrung – oder nur die alte Stimme?",
+   "stil": "tusche",
+   "tag": 22,
+   "tiktok_hashtags": [
+    "#mindset",
+    "#mut",
+    "#zweifel"
+   ],
+   "tiktok_text": "Nicht jeder Zweifel ist Erfahrung. Mindset, Mut.",
+   "wortzahl": 67,
+   "youtube_beschreibung": "Warum nur manche Zweifel Erfahrung enthalten. Denkfehler aus „Der eigene Ratgeber“.",
+   "youtube_titel": "„Hör immer auf deine Zweifel“ – wirklich?"
+  },
+  {
+   "angepinnter_kommentar": "Muss man sich gute Laune erst verdienen?",
+   "buchhinweis": true,
+   "einheit_id": "E-250",
+   "endkarte": false,
+   "folien": [
+    "Gute Laune kommt nicht nur nach dem Erfolg. Oft kommt sie davor.",
+    "Die Annahme: Erst der Erfolg, dann das gute Gefühl. Wer zufrieden ist, hat es sich verdient.",
+    "Der Befund: Eine große Auswertung von Querschnitts-, Langzeit- und experimentellen Studien sah es anders herum.",
+    "Häufiges positives Erleben ging Erfolgen in Arbeit, Beziehungen und Gesundheit oft voraus – und folgte ihnen nicht nur.",
+    "Die Grenze: Es sind häufige Zusammenhänge, keine Garantie. Gute Laune allein macht niemanden erfolgreich.",
+    "Für dich heißt das: Zufriedenheit steht der Entwicklung nicht im Weg. Was macht dir auf dem Weg schon Freude?",
+    "Quelle: Lyubomirsky, King & Diener (2005), The benefits of frequent positive affect"
+   ],
+   "format": "karussell",
+   "freigegeben": true,
+   "hook": "Gute Laune kommt nicht nur nach dem Erfolg. Oft kommt sie davor.",
+   "id": "C03-T23-K",
+   "instagram_caption": "Erst der Erfolg, dann die Freude? Eine große Auswertung zeigt: Positives Erleben geht Erfolgen oft voraus. Was macht dir auf dem Weg schon Freude?",
+   "instagram_hashtags": [
+    "#psychologie",
+    "#forschung",
+    "#zufriedenheit",
+    "#erfolg",
+    "#studie"
+   ],
+   "laenge": "karussell",
+   "plattformen": [
+    "instagram"
+   ],
+   "pruefung": 82,
+   "quelle": "Lyubomirsky, S., King, L., & Diener, E. (2005). The benefits of frequent positive affect: Does happiness lead to success?",
+   "serie": "Studie sagt",
+   "serie_nummer": 11,
+   "sprechtext": "",
+   "stil": "klar",
+   "tag": 23,
+   "tiktok_hashtags": [
+    "#psychologie",
+    "#forschung",
+    "#zufriedenheit"
+   ],
+   "tiktok_text": "Erst Freude, dann Erfolg? Psychologie, Forschung.",
+   "wortzahl": 106,
+   "youtube_beschreibung": "Was eine große Auswertung über positives Erleben und Erfolg zeigt. Quelle: Lyubomirsky, King & Diener (2005).",
+   "youtube_titel": "Kommt das gute Gefühl vor dem Erfolg?"
+  },
+  {
+   "angepinnter_kommentar": "Hat dich ein erreichtes Ziel schon mal enttäuscht?",
+   "buchhinweis": false,
+   "einheit_id": "E-049",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Bringt ja eh nichts“ stimmt fast nie.",
+   "id": "C03-T23-V",
+   "instagram_caption": "Wenn das große Gefühl am Ziel ausbleibt, wirkt der ganze Weg plötzlich umsonst. War er aber nicht. Was hat dir ein Ziel gebracht, das du erst später gemerkt hast?",
+   "instagram_hashtags": [
+    "#ziele",
+    "#motivation",
+    "#fortschritt",
+    "#mindset"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "tiktok",
+    "instagram"
+   ],
+   "pruefung": 81,
+   "quelle": "",
+   "serie": "Klartext",
+   "serie_nummer": 12,
+   "sprechtext": "[confident] „Bringt ja eh nichts“ stimmt fast nie. Es fühlt sich nur so an. Du hast monatelang trainiert, endlich das Ziel erreicht – und das große Gefühl bleibt aus. [thoughtful] Dann liegt der Schluss nahe: Der ganze Weg war umsonst. Aber das Gefühl am Ziel ist nur ein Moment. Die Kraft, die Routine, das Durchhalten sind trotzdem da. [warmly] Nur weil der Moment leiser war als gedacht, war der Weg nicht leer. [curious] Was hat dir ein Ziel gebracht, das du erst später gemerkt hast?",
+   "stil": "himmel",
+   "tag": 23,
+   "tiktok_hashtags": [
+    "#ziele",
+    "#motivation",
+    "#fortschritt"
+   ],
+   "tiktok_text": "Der Weg zählt, auch wenn das Ziel leise war. Ziele, Motivation.",
+   "wortzahl": 80,
+   "youtube_beschreibung": "Warum ein leiser Moment am Ziel den Weg nicht entwertet. Klartext aus „Der eigene Ratgeber“.",
+   "youtube_titel": "„Bringt ja eh nichts“ stimmt fast nie"
+  },
+  {
+   "angepinnter_kommentar": "Woran merkst du, dass du vorankommst?",
+   "buchhinweis": false,
+   "einheit_id": "E-051",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Gut Ding will Weile haben.“",
+   "id": "C03-T24-V",
+   "instagram_caption": "Gut Ding will Weile haben – aber die Weile sieht man nur, wenn man auf den eigenen Anfang schaut. Wo stehst du heute im Vergleich zu deinem Start?",
+   "instagram_hashtags": [
+    "#fortschritt",
+    "#sprichwort",
+    "#training",
+    "#geduld",
+    "#mindset"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pruefung": 84,
+   "quelle": "",
+   "serie": "Sprichwort",
+   "serie_nummer": 7,
+   "sprechtext": "[serious] „Gut Ding will Weile haben.“ [confident] Das Problem ist nur, dass du die Weile nicht siehst. Du schaust immer aufs ferne Ziel: zwanzig Klimmzüge, das fertige Buch, das volle Konto. Und von dort aus wirkt jeder Schritt winzig. [thoughtful] Fortschritt wird erst spürbar, wenn du ihn an deinem eigenen Anfang misst. Vier Klimmzüge statt zwei sind doppelt so viele, auch wenn zwanzig noch weit weg sind. [curious] Wo stehst du heute im Vergleich zu deinem Anfang?",
+   "stil": "tusche",
+   "tag": 24,
+   "tiktok_hashtags": [
+    "#fortschritt",
+    "#training",
+    "#sprichwort"
+   ],
+   "tiktok_text": "Miss dich an deinem Anfang. Fortschritt, Training.",
+   "wortzahl": 73,
+   "youtube_beschreibung": "Ein bekanntes Sprichwort und warum Fortschritt erst am eigenen Anfang sichtbar wird. Aus „Der eigene Ratgeber“.",
+   "youtube_titel": "„Gut Ding will Weile haben“ – und dein Fortschritt?",
+   "zitat_lauter": true,
+   "zitat_von": "Sprichwort"
+  },
+  {
+   "angepinnter_kommentar": "Was hält dich vom ersten Schritt ab?",
+   "buchhinweis": false,
+   "einheit_id": "E-075",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Eine Reise von tausend Meilen beginnt mit dem ersten Schritt.“",
+   "id": "C03-T25-V",
+   "instagram_caption": "Eine Reise von tausend Meilen beginnt mit dem ersten Schritt – unter deinen Füßen. Meist fehlt nicht das Wissen, sondern das Zutrauen, dass ein kleiner Schritt zählt. Was wäre deiner heute?",
+   "instagram_hashtags": [
+    "#laozi",
+    "#philosophie",
+    "#zitate",
+    "#motivation",
+    "#anfangen"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "youtube",
+    "instagram"
+   ],
+   "pruefung": 83,
+   "quelle": "Laozi (zugeschrieben): Daodejing, Kap. 64; wörtlich eher „beginnt unter deinen Füßen“",
+   "serie": "Zitat",
+   "serie_nummer": 10,
+   "sprechtext": "[serious] „Eine Reise von tausend Meilen beginnt mit dem ersten Schritt.“ [thoughtful] Der Satz wird Laozi zugeschrieben und steht sinngemäß im Daodejing. Wörtlich heißt es dort: Sie beginnt unter deinen Füßen. Meistens fehlt uns gar nicht das Wissen, wie der erste Schritt aussieht. Uns fehlt das Zutrauen, dass so ein kleiner Schritt überhaupt einen Anfang wert ist. [warmly] Er ist es. Größer fängt keine Reise an. [curious] Was wäre dein erster Schritt – heute noch?",
+   "stil": "himmel",
+   "tag": 25,
+   "tiktok_hashtags": [
+    "#motivation",
+    "#ziele",
+    "#laozi"
+   ],
+   "tiktok_text": "Klein anfangen ist kein schlechter Anfang. Motivation, Ziele.",
+   "wortzahl": 70,
+   "youtube_beschreibung": "Ein Satz aus dem Daodejing und warum ein kleiner Schritt einen Anfang wert ist. Aus „Der eigene Ratgeber“.",
+   "youtube_titel": "Laozi: Die Reise beginnt mit dem ersten Schritt",
+   "zitat_lauter": true,
+   "zitat_von": "Laozi"
+  },
+  {
+   "angepinnter_kommentar": "Musst du alles ausprobieren?",
+   "buchhinweis": true,
+   "einheit_id": "E-044",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Deine Zeit ist begrenzt. Ein bewusst gewählter Weg darf andere Wege unbegangen lassen.“",
+   "id": "C03-T26-V",
+   "instagram_caption": "Ein Satz aus dem Buch zum Jahresende: Deine Zeit ist begrenzt. Ein bewusst gewählter Weg darf andere Wege unbegangen lassen. Welchen lässt du im neuen Jahr gern liegen?",
+   "instagram_hashtags": [
+    "#leben",
+    "#entscheidungen",
+    "#zitate",
+    "#jahresende"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "youtube",
+    "instagram"
+   ],
+   "pruefung": 82,
+   "quelle": "",
+   "serie": "Innehalten",
+   "serie_nummer": 6,
+   "sprechtext": "[serious] „Deine Zeit ist begrenzt. Ein bewusst gewählter Weg darf andere Wege unbegangen lassen.“ [thoughtful] Kurz vor dem Jahreswechsel kommt oft die Liste. Was du alles noch machen, lernen und erleben müsstest. Jeder Weg, den du nicht gehst, fühlt sich dann wie ein Versäumnis an. [warmly] Aber du musst nicht alles leben. Ein Weg, den du bewusst gewählt hast, darf genügen. [curious] Welchen Weg lässt du im neuen Jahr gern liegen?",
+   "stil": "himmel",
+   "tag": 26,
+   "tiktok_hashtags": [
+    "#leben",
+    "#entscheidungen",
+    "#jahresende"
+   ],
+   "tiktok_text": "Nicht jeder Weg muss gegangen werden. Leben, Entscheidungen.",
+   "wortzahl": 67,
+   "youtube_beschreibung": "Ein Satz zum Innehalten aus „Der eigene Ratgeber“, passend zum Jahreswechsel.",
+   "youtube_titel": "Ein gewählter Weg darf andere unbegangen lassen",
+   "zitat_lauter": true,
+   "zitat_von": "Der eigene Ratgeber"
+  },
+  {
+   "angepinnter_kommentar": "Was hast du verstanden, aber noch nicht umgesetzt?",
+   "buchhinweis": true,
+   "einheit_id": "E-061",
+   "endkarte": false,
+   "folien": [
+    "Die Einfachheit der Erklärung hat noch nichts daran geändert, welchen Maßstab du tatsächlich benutzt.",
+    "Verstanden ist nicht verändert. Welchen Gedanken hast du dieses Jahr verstanden – und lebst trotzdem noch nach dem alten Maßstab?",
+    "Aus: Der eigene Ratgeber"
+   ],
+   "format": "karussell",
+   "freigegeben": true,
+   "hook": "Die Einfachheit der Erklärung hat noch nichts daran geändert, welchen Maßstab du tatsächlich benutzt.",
+   "id": "C03-T27-K",
+   "instagram_caption": "Etwas zu verstehen heißt noch nicht, den eigenen Maßstab geändert zu haben. Welchen Gedanken hast du dieses Jahr verstanden – und lebst trotzdem noch nach dem alten?",
+   "instagram_hashtags": [
+    "#mindset",
+    "#veraenderung",
+    "#zitate",
+    "#jahresende"
+   ],
+   "laenge": "karussell",
+   "plattformen": [
+    "instagram"
+   ],
+   "pruefung": 80,
+   "quelle": "",
+   "serie": "Ein Satz",
+   "serie_nummer": 8,
+   "sprechtext": "",
+   "stil": "himmel",
+   "tag": 27,
+   "tiktok_hashtags": [
+    "#mindset",
+    "#jahresende",
+    "#veraenderung"
+   ],
+   "tiktok_text": "Verstanden ist nicht verändert. Mindset, Jahresende.",
+   "wortzahl": 38,
+   "youtube_beschreibung": "Ein Satz aus „Der eigene Ratgeber“ über Einsicht und Maßstab.",
+   "youtube_titel": "Verstanden ist nicht verändert"
+  },
+  {
+   "angepinnter_kommentar": "Was war dein unterschätzter Erfolg dieses Jahr?",
+   "buchhinweis": false,
+   "einheit_id": "E-047",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "Dein Jahr war besser, als dein Urteil sagt.",
+   "id": "C03-T27-V",
+   "instagram_caption": "Am Jahresende zählt man gern, was fehlt. Dabei wandert das Urteil über den eigenen Stand einfach mit. Was kannst du heute, das du vor einem Jahr noch nicht konntest?",
+   "instagram_hashtags": [
+    "#jahresrueckblick",
+    "#fortschritt",
+    "#motivation",
+    "#mindset"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "tiktok",
+    "instagram"
+   ],
+   "pruefung": 83,
+   "quelle": "",
+   "serie": "Eine Frage",
+   "serie_nummer": 9,
+   "sprechtext": "[confident] Dein Jahr war besser, als dein Urteil sagt. Das merkst du nur nicht. Du bist stärker geworden, hast Neues gelernt, Dinge geschafft, die dir vor einem Jahr schwergefallen wären. [thoughtful] Aber das Urteil über den eigenen Stand bleibt oft gleich: noch nicht da. Es wandert einfach mit, sobald du ein Stück weiter bist. [curious] Was kannst du heute, das du vor einem Jahr noch nicht konntest?",
+   "stil": "tusche",
+   "tag": 27,
+   "tiktok_hashtags": [
+    "#jahresrueckblick",
+    "#motivation",
+    "#fortschritt"
+   ],
+   "tiktok_text": "Was hast du dieses Jahr geschafft? Jahresrückblick, Motivation.",
+   "wortzahl": 64,
+   "youtube_beschreibung": "Eine Frage zum Jahresende: Was hast du geschafft, das du übersiehst? Aus „Der eigene Ratgeber“.",
+   "youtube_titel": "Dein Jahr war besser, als dein Urteil sagt"
+  },
+  {
+   "angepinnter_kommentar": "Vorsätze zum neuen Jahr – sinnvoll oder Selbstbetrug?",
+   "buchhinweis": true,
+   "einheit_id": "E-224",
+   "endkarte": true,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Neues Jahr, neues Glück?“",
+   "id": "C03-T28-V",
+   "instagram_caption": "Neues Jahr, neues Glück? Die Forschung zeigt: An Neuanfängen beginnen Menschen deutlich eher mit Vorhaben. Das Glück kommt nicht mit dem Datum – aber der Schwung. Was fängst du an?",
+   "instagram_hashtags": [
+    "#neujahr",
+    "#vorsaetze",
+    "#motivation",
+    "#psychologie",
+    "#forschung"
+   ],
+   "laenge": "lang",
+   "plattformen": [
+    "youtube",
+    "instagram"
+   ],
+   "pruefung": 86,
+   "quelle": "Dai, H., Milkman, K. L., & Riis, J. (2014). The fresh start effect: Temporal landmarks motivate aspirational behavior",
+   "serie": "Tiefer",
+   "serie_nummer": 12,
+   "sprechtext": "[serious] „Neues Jahr, neues Glück?“ [confident] Das Sprichwort hat einen wahren Kern. Und der lässt sich sogar messen. Am ersten Januar sind die Fitnessstudios voll, die Vorsätze frisch, die Listen geschrieben. Viele belächeln das. Im Februar ist ja eh alles vorbei. [thoughtful] Die Forschung sieht es differenzierter. Hengchen Dai, Katherine Milkman und Jason Riis haben 2014 untersucht, wann Menschen mit Vorhaben anfangen. An bestimmten Zeitpunkten – dem Anfang einer Woche, eines Monats oder eines Jahres – beginnen sie deutlich eher. Suchanfragen zum Abnehmen, Besuche im Studio und selbst eingegangene Verpflichtungen nahmen danach messbar zu. Die Forscher nennen das den Neuanfangseffekt. Es gibt also Momente, in denen die Bereitschaft größer ist. Das Glück kommt nicht mit dem Datum. Aber der Schwung kommt mit. [warmly] Lass ihn nicht verstreichen. Nicht mit zehn Vorsätzen, sondern mit einem ersten, kleinen Schritt. [curious] Was fängst du nächste Woche an?",
+   "stil": "tusche",
+   "tag": 28,
+   "tiktok_hashtags": [
+    "#neujahr",
+    "#vorsaetze",
+    "#motivation"
+   ],
+   "tiktok_text": "Der Jahresanfang gibt echten Schwung. Neujahr, Vorsätze.",
+   "wortzahl": 137,
+   "youtube_beschreibung": "Der Neuanfangseffekt: warum Menschen zu Jahresbeginn eher anfangen. Quelle: Dai, Milkman & Riis (2014). Aus „Der eigene Ratgeber“.",
+   "youtube_titel": "„Neues Jahr, neues Glück?“ – was die Forschung sagt"
+  },
+  {
+   "angepinnter_kommentar": "Nachdenken oder ausprobieren – was hilft dir mehr?",
+   "buchhinweis": false,
+   "einheit_id": "E-039",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "Manche Antworten findest du nicht im Kopf.",
+   "id": "C03-T29-V",
+   "instagram_caption": "Manche Fragen lassen sich nicht im Kopf beantworten – ein Teil der Antwort liegt im Erleben. Welche Frage willst du dieses Jahr ausprobieren statt durchdenken?",
+   "instagram_hashtags": [
+    "#neujahr",
+    "#entscheidungen",
+    "#mindset",
+    "#leben"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pruefung": 82,
+   "quelle": "",
+   "serie": "Klartext",
+   "serie_nummer": 13,
+   "sprechtext": "[confident] Manche Antworten findest du nicht im Kopf. Egal, wie lange du nachdenkst. Ob dir der neue Job liegt, ob die Stadt passt, ob ein Sport Spaß macht. [thoughtful] Ein Teil dieser Antworten liegt im Erleben. Du kannst ihn nicht vorher ausrechnen. [warmly] Das neue Jahr muss keine perfekte Entscheidung bringen. Ein echter Versuch reicht, um mehr zu wissen. [curious] Welche Frage willst du dieses Jahr nicht mehr nur im Kopf beantworten?",
+   "stil": "himmel",
+   "tag": 29,
+   "tiktok_hashtags": [
+    "#neujahr",
+    "#entscheidungen",
+    "#mindset"
+   ],
+   "tiktok_text": "Ausprobieren statt ausrechnen. Neujahr, Entscheidungen.",
+   "wortzahl": 68,
+   "youtube_beschreibung": "Warum ein Teil der Antwort erst im Erleben liegt. Klartext aus „Der eigene Ratgeber“.",
+   "youtube_titel": "Manche Antworten findest du nicht im Kopf"
+  },
+  {
+   "angepinnter_kommentar": "Braucht man Druck, um gut zu werden?",
+   "buchhinweis": false,
+   "einheit_id": "E-252",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Druck bringt Leistung.“",
+   "id": "C03-T30-V",
+   "instagram_caption": "Druck bringt Leistung? Die Forschung zeigt: Wer etwas tut, weil es ihm etwas bedeutet, hält länger durch und arbeitet besser als unter Druck. Was machst du gerade nur aus Druck?",
+   "instagram_hashtags": [
+    "#motivation",
+    "#disziplin",
+    "#leistung",
+    "#psychologie"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pruefung": 83,
+   "quelle": "Deci, E. L., & Ryan, R. M. (2008). Facilitating optimal motivation and psychological well-being across life's domains",
+   "serie": "Denkfehler",
+   "serie_nummer": 15,
+   "sprechtext": "[confident] „Druck bringt Leistung.“ Kurzfristig vielleicht. Auf Dauer eher nicht. Training aus schlechtem Gewissen, Lernen aus Angst vor der Note, Arbeit nur, weil jemand zuschaut. [thoughtful] Die Motivationsforschung unterscheidet zwei Arten von Antrieb. Wer etwas tut, weil es ihm selbst etwas bedeutet, hält meist länger durch. Und er arbeitet besser als unter Druck oder aus Schuld. Druck kann dich starten. Halten tut dich meistens etwas anderes. [curious] Was machst du gerade nur aus Druck?",
+   "stil": "tusche",
+   "tag": 30,
+   "tiktok_hashtags": [
+    "#motivation",
+    "#disziplin",
+    "#leistung"
+   ],
+   "tiktok_text": "Druck startet. Bedeutung hält. Motivation, Disziplin.",
+   "wortzahl": 71,
+   "youtube_beschreibung": "Was die Selbstbestimmungstheorie über Druck und eigene Bedeutung sagt. Quelle: Deci & Ryan (2008). Denkfehler aus „Der eigene Ratgeber“.",
+   "youtube_titel": "„Druck bringt Leistung“ – auf Dauer nicht"
+  },
+  {
+   "angepinnter_kommentar": "Wartest du auf Lust – oder fängst du einfach an?",
+   "buchhinweis": false,
+   "einheit_id": "E-085",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Der Appetit kommt beim Essen.“",
+   "id": "C03-T01-V",
+   "instagram_caption": "Der Appetit kommt beim Essen – und die Lust oft erst beim Machen. Wer auf das richtige Gefühl wartet, wartet häufig zu lange. Wofür wartest du gerade noch auf Lust?",
+   "instagram_hashtags": [
+    "#motivation",
+    "#disziplin",
+    "#sprichwort",
+    "#mindset"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pruefung": 85,
+   "quelle": "",
+   "serie": "Sprichwort",
+   "serie_nummer": 3,
+   "sprechtext": "[serious] „Der Appetit kommt beim Essen.“ [confident] Das gilt nicht nur am Tisch. Du wartest auf Lust, bevor du mit dem Training, dem Projekt oder der Bewerbung anfängst. [thoughtful] Aber das gute Gefühl kommt meistens erst durchs Weitermachen. Wer wartet, bis alle Zweifel weg sind, wartet auf etwas, das erst nach dem Handeln kommt. [curious] Wofür wartest du gerade noch auf den Appetit?",
+   "stil": "tusche",
+   "tag": 31,
+   "tiktok_hashtags": [
+    "#motivation",
+    "#disziplin",
+    "#sprichwort"
+   ],
+   "tiktok_text": "Lust kommt oft erst beim Machen. Motivation, Disziplin.",
+   "wortzahl": 59,
+   "youtube_beschreibung": "Ein bekanntes Sprichwort und warum das gute Gefühl oft erst nach dem Anfangen kommt. Aus „Der eigene Ratgeber“.",
+   "youtube_titel": "„Der Appetit kommt beim Essen“ – auch bei Zielen",
+   "zitat_lauter": true,
+   "zitat_von": "Sprichwort"
+  },
+  {
+   "angepinnter_kommentar": "Muss ein guter Weg schwer sein?",
+   "buchhinweis": true,
+   "einheit_id": "E-070",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Es darf einfach sein. Auch dann, wenn du lange gebraucht hast, um das zu akzeptieren.“",
+   "id": "C03-T02-V",
+   "instagram_caption": "Ein Satz aus dem Buch: Es darf einfach sein. Auch dann, wenn du lange gebraucht hast, um das zu akzeptieren. Was darf bei dir endlich leicht sein?",
+   "instagram_hashtags": [
+    "#mindset",
+    "#leichtigkeit",
+    "#zitate",
+    "#leben"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "youtube",
+    "instagram"
+   ],
+   "pruefung": 82,
+   "quelle": "",
+   "serie": "Innehalten",
+   "serie_nummer": 4,
+   "sprechtext": "[serious] „Es darf einfach sein. Auch dann, wenn du lange gebraucht hast, um das zu akzeptieren.“ [thoughtful] Viele glauben, ein guter Weg muss wehtun. Sonst zählt er nicht. Und wenn es plötzlich leicht läuft, fühlt sich das fast verdächtig an. [warmly] Dabei ist leicht kein Zeichen für falsch. Manchmal hast du einfach gefunden, was zu dir passt. [curious] Was darf bei dir endlich einfach sein?",
+   "stil": "himmel",
+   "tag": 32,
+   "tiktok_hashtags": [
+    "#mindset",
+    "#leben",
+    "#leichtigkeit"
+   ],
+   "tiktok_text": "Leicht heißt nicht falsch. Mindset, Leben.",
+   "wortzahl": 61,
+   "youtube_beschreibung": "Ein Satz zum Innehalten aus „Der eigene Ratgeber“ über den Verdacht gegen das Leichte.",
+   "youtube_titel": "Es darf einfach sein",
+   "zitat_lauter": true,
+   "zitat_von": "Der eigene Ratgeber"
+  },
+  {
+   "angepinnter_kommentar": "Ist etwas mehr wert, wenn man es selbst gemacht hat?",
+   "buchhinweis": true,
+   "einheit_id": "E-211",
+   "endkarte": false,
+   "folien": [
+    "Was du selbst gebaut hast, findest du besser. Auch wenn es dasselbe ist.",
+    "Die Annahme: Wir bewerten Dinge danach, wie gut sie sind. Nicht danach, wer sie gemacht hat.",
+    "Das Experiment: Teilnehmende bauten einfache Möbel selbst zusammen. Andere bekamen identische, fertig aufgebaute Stücke.",
+    "Der Befund: Die selbst gebauten Möbel wurden höher bewertet als die identischen fertigen. Die Forscher nannten das den IKEA-Effekt.",
+    "Die Grenze: Der Effekt trat nur auf, wenn die Teilnehmenden den Bau auch abgeschlossen hatten. Halb fertig zählte nicht.",
+    "Für dich heißt das: Eigene Mühe macht Dinge wertvoller – fürs Gefühl. Ob sie auch besser sind, ist eine andere Frage. Was findest du gut, weil du es selbst gemacht hast?",
+    "Quelle: Norton, Mochon & Ariely (2012), The IKEA effect: When labor leads to love"
+   ],
+   "format": "karussell",
+   "freigegeben": true,
+   "hook": "Was du selbst gebaut hast, findest du besser. Auch wenn es dasselbe ist.",
+   "id": "C03-T03-K",
+   "instagram_caption": "Der IKEA-Effekt: Selbst gebaute Möbel werden höher bewertet als identische fertige – wenn man sie fertig gebaut hat. Was findest du gut, weil du es selbst gemacht hast?",
+   "instagram_hashtags": [
+    "#psychologie",
+    "#forschung",
+    "#ikeaeffekt",
+    "#mindset",
+    "#studie"
+   ],
+   "laenge": "karussell",
+   "plattformen": [
+    "instagram"
+   ],
+   "pruefung": 85,
+   "quelle": "Norton, M. I., Mochon, D., & Ariely, D. (2012). The IKEA effect: When labor leads to love",
+   "serie": "Studie sagt",
+   "serie_nummer": 8,
+   "sprechtext": "",
+   "stil": "klar",
+   "tag": 33,
+   "tiktok_hashtags": [
+    "#psychologie",
+    "#forschung",
+    "#ikeaeffekt"
+   ],
+   "tiktok_text": "Selbst gebaut fühlt sich besser an. Psychologie, Forschung.",
+   "wortzahl": 126,
+   "youtube_beschreibung": "Selbst gebaut und höher bewertet. Quelle: Norton, Mochon & Ariely (2012).",
+   "youtube_titel": "Der IKEA-Effekt: Was die Forschung sagt"
+  },
+  {
+   "angepinnter_kommentar": "Wofür verschwendest du die meiste Zeit?",
+   "buchhinweis": false,
+   "einheit_id": "E-079",
+   "endkarte": false,
+   "folien": [],
+   "format": "video",
+   "freigegeben": true,
+   "hook": "„Wir haben nicht zu wenig Zeit, sondern wir verschwenden viel davon.“",
+   "id": "C03-T03-V",
+   "instagram_caption": "Seneca: Wir haben nicht zu wenig Zeit, sondern verschwenden viel davon. Auch endloses Grübeln gehört dazu. Über welche Frage denkst du schon zu lange nach?",
+   "instagram_hashtags": [
+    "#seneca",
+    "#stoizismus",
+    "#zitate",
+    "#zeit",
+    "#entscheidungen"
+   ],
+   "laenge": "normal",
+   "plattformen": [
+    "youtube",
+    "instagram"
+   ],
+   "pruefung": 84,
+   "quelle": "Seneca: De brevitate vitae 1,3 („non exiguum temporis habemus, sed multum perdidimus“), übersetzt",
+   "serie": "Zitat",
+   "serie_nummer": 6,
+   "sprechtext": "[serious] „Wir haben nicht zu wenig Zeit, sondern wir verschwenden viel davon.“ [thoughtful] Das schrieb Seneca in seiner Schrift über die Kürze des Lebens. Eine Form der Verschwendung fällt kaum auf. Monate, in denen du über eine Entscheidung nachdenkst, die sich im Kopf nicht mehr klären lässt. Irgendwann bringt weiteres Grübeln nichts Neues. Dann braucht es einen Schritt, damit es etwas zu beurteilen gibt. [curious] Über welche Frage denkst du schon zu lange nach?",
+   "stil": "tusche",
+   "tag": 33,
+   "tiktok_hashtags": [
+    "#zeit",
+    "#entscheidungen",
+    "#seneca"
+   ],
+   "tiktok_text": "Grübeln kostet mehr Zeit, als du denkst. Zeit, Entscheidungen.",
+   "wortzahl": 71,
+   "youtube_beschreibung": "Ein Satz von Seneca und warum Grübeln irgendwann keine Antworten mehr bringt. Aus „Der eigene Ratgeber“.",
+   "youtube_titel": "Seneca: Wir haben genug Zeit – und verschwenden sie",
+   "zitat_lauter": true,
+   "zitat_von": "Seneca"
+  }
+ ]
+}
