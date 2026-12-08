@@ -989,12 +989,21 @@
   ]
  },
  "C03-T10-V": {
+  "buffer": {
+   "instagram": "6b1823bfe263ac2910e2cb7c",
+   "youtube": "6b1823c06dfcee8b4c864ec9"
+  },
+  "fertig": true,
   "gerendert": "2026-12-08T16:32+01:00",
   "medien": [
    "C03-T10-V.mp4"
   ]
  },
  "C03-T11-K": {
+  "buffer": {
+   "instagram": "6b1823c2e263ac2910e2cd0b"
+  },
+  "fertig": true,
   "gerendert": "2026-12-08T16:32+01:00",
   "medien": [
    "C03-T11-K_01.jpg",
