@@ -1017,12 +1017,23 @@
   ]
  },
  "C03-T11-V": {
+  "buffer": {
+   "instagram": "6b1998945232f4ddc2ae6173",
+   "tiktok": "6b199894c9f68c148ddd9fa2",
+   "youtube": "6b199895c66f35512b15b376"
+  },
+  "fertig": true,
   "gerendert": "2026-12-09T18:57+01:00",
   "medien": [
    "C03-T11-V.mp4"
   ]
  },
  "C03-T12-V": {
+  "buffer": {
+   "instagram": "6b199896c9f68c148ddd9fa5",
+   "youtube": "6b1998975232f4ddc2ae618f"
+  },
+  "fertig": true,
   "gerendert": "2026-12-09T18:57+01:00",
   "medien": [
    "C03-T12-V.mp4"
