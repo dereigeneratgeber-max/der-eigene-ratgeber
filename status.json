@@ -1063,6 +1063,10 @@
   ]
  },
  "C03-T15-K": {
+  "buffer": {
+   "instagram": "6b1da4c7466ad54a078935ce"
+  },
+  "fertig": true,
   "gerendert": "2026-12-12T20:42+01:00",
   "medien": [
    "C03-T15-K_01.jpg",
@@ -1071,6 +1075,11 @@
   ]
  },
  "C03-T15-V": {
+  "buffer": {
+   "instagram": "6b1da4c7466ad54a078935cf",
+   "youtube": "6b1da4c8f30f22d706e5a65f"
+  },
+  "fertig": true,
   "gerendert": "2026-12-12T20:42+01:00",
   "medien": [
    "C03-T15-V.mp4"
