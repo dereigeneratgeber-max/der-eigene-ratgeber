@@ -2821,6 +2821,19 @@
      "views": 9
     }
    }
+  },
+  "C03-T13-V": {
+   "youtube": {
+    "aktualisiert": "2026-12-10T19:48:36.105Z",
+    "buffer_id": "6b1b0214244e24c9f77f8f25",
+    "gesendet": "2026-12-16T17:30:00.000Z",
+    "werte": {
+     "comments": 0,
+     "engagementRate": 0,
+     "reactions": 0,
+     "views": 0
+    }
+   }
   }
  },
  "fehler": [],
@@ -2838,20 +2851,20 @@
    "name": "der EIGENE Ratgeber"
   }
  },
- "stand": "2026-12-16T02:38+00:00",
+ "stand": "2026-12-16T17:34+00:00",
  "summen_30_tage": {
   "instagram": {
-   "averageTimeWatched": 3.42,
+   "averageTimeWatched": 3.36,
    "comments": 0,
-   "engagementRate": 3.04,
+   "engagementRate": 3.02,
    "follows": 0,
-   "postCount": 35,
-   "reach": 1282,
-   "reactions": 35,
+   "postCount": 34,
+   "reach": 1226,
+   "reactions": 33,
    "saves": 3,
    "shares": 1,
-   "totalTimeWatched": 75.97,
-   "views": 1487
+   "totalTimeWatched": 71.11,
+   "views": 1424
   },
   "tiktok": {
    "averageTimeWatched": 0,
@@ -2866,10 +2879,10 @@
   },
   "youtube": {
    "comments": 0,
-   "engagementRate": 0.47,
-   "postCount": 18,
-   "reactions": 13,
-   "views": 2761
+   "engagementRate": 0.31,
+   "postCount": 17,
+   "reactions": 7,
+   "views": 2232
   }
  }
 }
