@@ -1255,12 +1255,22 @@
   ]
  },
  "C03-T27-V": {
+  "buffer": {
+   "instagram": "6b2fa0312b0a87107438e8f5",
+   "tiktok": "6b2fa0312b0a87107438e8f7"
+  },
+  "fertig": true,
   "gerendert": "2026-12-26T12:00+01:00",
   "medien": [
    "C03-T27-V.mp4"
   ]
  },
  "C03-T28-V": {
+  "buffer": {
+   "instagram": "6b2fa033b240e18b87e7169f",
+   "youtube": "6b2fa03373b72b98a4141278"
+  },
+  "fertig": true,
   "gerendert": "2026-12-26T12:00+01:00",
   "medien": [
    "C03-T28-V.mp4"
