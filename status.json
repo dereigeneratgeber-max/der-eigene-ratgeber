@@ -910,6 +910,18 @@
   ]
  },
  "C03-T01-V": {
+  "buffer": {
+   "instagram": "6b33aa54fca14a42e2eb684e",
+   "tiktok": "6b33aa5508b98c8bb3fe6115"
+  },
+  "fehler": {
+   "youtube": {
+    "meldungen": [
+     "Variante 1: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+    ],
+    "zeit": "2026-12-29T13:40+01:00"
+   }
+  },
   "gerendert": "2026-12-29T13:37+01:00",
   "medien": [
    "C03-T01-V.mp4"
