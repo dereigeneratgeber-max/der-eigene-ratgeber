@@ -1062,7 +1062,7 @@
     }
    },
    "youtube": {
-    "aktualisiert": "2026-11-28T17:27:27.880Z",
+    "aktualisiert": "2026-12-29T20:01:07.058Z",
     "buffer_id": "6adaeca09ef33e7811bbd5be",
     "gesendet": "2026-10-29T17:30:00.000Z",
     "werte": {
@@ -1123,7 +1123,7 @@
     }
    },
    "youtube": {
-    "aktualisiert": "2026-11-29T18:17:17.264Z",
+    "aktualisiert": "2026-12-29T20:01:07.058Z",
     "buffer_id": "6add8aa13d5b27036bb7f6af",
     "gesendet": "2026-10-31T17:30:00.000Z",
     "werte": {
@@ -2144,7 +2144,7 @@
   },
   "C02-T22-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T00:54:57.362Z",
+    "aktualisiert": "2026-12-30T00:59:52.501Z",
     "buffer_id": "6b00448e7efc64d5e41d9218",
     "gesendet": "2026-11-25T17:30:00.000Z",
     "werte": {
@@ -2173,7 +2173,7 @@
   },
   "C02-T23-K": {
    "instagram": {
-    "aktualisiert": "2026-12-29T00:54:57.368Z",
+    "aktualisiert": "2026-12-30T00:59:52.539Z",
     "buffer_id": "6b004490fc5b97f0f807f934",
     "gesendet": "2026-11-26T11:30:00.000Z",
     "werte": {
@@ -2190,7 +2190,7 @@
   },
   "C02-T23-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T00:54:57.404Z",
+    "aktualisiert": "2026-12-30T00:59:52.507Z",
     "buffer_id": "6b019283846b0ee90709ab56",
     "gesendet": "2026-11-26T17:30:00.000Z",
     "werte": {
@@ -2234,7 +2234,7 @@
   },
   "C02-T24-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T00:54:57.353Z",
+    "aktualisiert": "2026-12-30T00:59:52.558Z",
     "buffer_id": "6b02e2f3d5eabfb8cca997ba",
     "gesendet": "2026-11-27T17:30:00.000Z",
     "werte": {
@@ -2263,7 +2263,7 @@
   },
   "C02-T25-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T00:54:57.352Z",
+    "aktualisiert": "2026-12-30T00:59:52.531Z",
     "buffer_id": "6b045315d39fa532884a1976",
     "gesendet": "2026-11-28T17:30:00.000Z",
     "werte": {
@@ -2292,7 +2292,7 @@
   },
   "C02-T26-K": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.429Z",
+    "aktualisiert": "2026-12-30T00:59:52.570Z",
     "buffer_id": "6b045317d39fa532884a1a87",
     "gesendet": "2026-11-29T11:30:00.000Z",
     "werte": {
@@ -2309,7 +2309,7 @@
   },
   "C02-T26-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.429Z",
+    "aktualisiert": "2026-12-30T00:59:52.490Z",
     "buffer_id": "6b05a5ec43c623dc0d2c6e27",
     "gesendet": "2026-11-29T17:30:00.000Z",
     "werte": {
@@ -2342,7 +2342,7 @@
   },
   "C02-T27-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.429Z",
+    "aktualisiert": "2026-12-30T09:33:52.465Z",
     "buffer_id": "6b06f104232e485be0cc75a2",
     "gesendet": "2026-11-30T17:30:00.000Z",
     "werte": {
@@ -2358,7 +2358,7 @@
     }
    },
    "tiktok": {
-    "aktualisiert": "2026-12-29T12:02:22.580Z",
+    "aktualisiert": "2026-12-30T11:05:40.991Z",
     "buffer_id": "6b06f10599c096db9441fb16",
     "gesendet": "2026-11-30T17:30:00.000Z",
     "werte": {
@@ -2375,7 +2375,7 @@
   },
   "C02-T28-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.429Z",
+    "aktualisiert": "2026-12-30T09:33:52.465Z",
     "buffer_id": "6b083b4804783328632367ed",
     "gesendet": "2026-12-01T17:30:00.000Z",
     "werte": {
@@ -2391,7 +2391,7 @@
     }
    },
    "youtube": {
-    "aktualisiert": "2026-12-28T14:15:28.498Z",
+    "aktualisiert": "2026-12-29T20:01:07.058Z",
     "buffer_id": "6b083b489a26fa19f0497323",
     "gesendet": "2026-12-01T17:30:00.000Z",
     "werte": {
@@ -2404,7 +2404,7 @@
   },
   "C02-T29-K": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.429Z",
+    "aktualisiert": "2026-12-30T09:33:52.465Z",
     "buffer_id": "6b083b499a26fa19f049735f",
     "gesendet": "2026-12-02T11:30:00.000Z",
     "werte": {
@@ -2421,7 +2421,7 @@
   },
   "C02-T29-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.429Z",
+    "aktualisiert": "2026-12-30T09:33:52.465Z",
     "buffer_id": "6b098c7d34d224b14a89b0ba",
     "gesendet": "2026-12-02T17:30:00.000Z",
     "werte": {
@@ -2437,7 +2437,7 @@
     }
    },
    "tiktok": {
-    "aktualisiert": "2026-12-29T12:02:22.580Z",
+    "aktualisiert": "2026-12-30T11:05:40.991Z",
     "buffer_id": "6b098c7eb83ec61257d02535",
     "gesendet": "2026-12-02T17:30:00.000Z",
     "werte": {
@@ -2452,7 +2452,7 @@
     }
    },
    "youtube": {
-    "aktualisiert": "2026-12-28T14:15:28.498Z",
+    "aktualisiert": "2026-12-29T20:01:07.058Z",
     "buffer_id": "6b098c7e18c8c6749bec1244",
     "gesendet": "2026-12-02T17:30:00.000Z",
     "werte": {
@@ -2465,7 +2465,7 @@
   },
   "C02-T30-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.429Z",
+    "aktualisiert": "2026-12-30T09:33:52.465Z",
     "buffer_id": "6b0ad1a2b793a21e71e55e02",
     "gesendet": "2026-12-03T17:30:00.000Z",
     "werte": {
@@ -2481,7 +2481,7 @@
     }
    },
    "tiktok": {
-    "aktualisiert": "2026-12-29T12:02:22.580Z",
+    "aktualisiert": "2026-12-30T11:05:40.991Z",
     "buffer_id": "6b0ad1a28e7dd71de78e4088",
     "gesendet": "2026-12-03T17:30:00.000Z",
     "werte": {
@@ -2498,7 +2498,7 @@
   },
   "C03-T04-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.429Z",
+    "aktualisiert": "2026-12-30T09:33:52.464Z",
     "buffer_id": "6b15b4180b3f568c37d26788",
     "gesendet": "2026-12-07T17:30:00.000Z",
     "werte": {
@@ -2514,7 +2514,7 @@
     }
    },
    "tiktok": {
-    "aktualisiert": "2026-12-29T12:02:22.580Z",
+    "aktualisiert": "2026-12-30T11:05:40.991Z",
     "buffer_id": "6b15b4180b3f568c37d267b6",
     "gesendet": "2026-12-07T17:30:00.000Z",
     "werte": {
@@ -2531,7 +2531,7 @@
   },
   "C03-T05-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.429Z",
+    "aktualisiert": "2026-12-30T09:33:52.464Z",
     "buffer_id": "6b15b41953f3e69d92e2a1e1",
     "gesendet": "2026-12-08T17:30:00.000Z",
     "werte": {
@@ -2547,7 +2547,7 @@
     }
    },
    "youtube": {
-    "aktualisiert": "2026-12-28T14:15:28.498Z",
+    "aktualisiert": "2026-12-29T20:01:07.058Z",
     "buffer_id": "6b15b41ab623788d98cf235b",
     "gesendet": "2026-12-08T17:30:00.000Z",
     "werte": {
@@ -2560,7 +2560,7 @@
   },
   "C03-T06-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.429Z",
+    "aktualisiert": "2026-12-30T09:33:52.464Z",
     "buffer_id": "6b15b41bd2f760b7339989fb",
     "gesendet": "2026-12-09T17:30:00.000Z",
     "werte": {
@@ -2576,7 +2576,7 @@
     }
    },
    "tiktok": {
-    "aktualisiert": "2026-12-29T12:02:22.580Z",
+    "aktualisiert": "2026-12-30T11:05:40.991Z",
     "buffer_id": "6b15b41b1c3199c0f2c4c05b",
     "gesendet": "2026-12-09T17:30:00.000Z",
     "werte": {
@@ -2593,7 +2593,7 @@
   },
   "C03-T07-K": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.428Z",
+    "aktualisiert": "2026-12-30T09:33:52.464Z",
     "buffer_id": "6b15b41cd2f760b733998b14",
     "gesendet": "2026-12-10T11:30:00.000Z",
     "werte": {
@@ -2610,7 +2610,7 @@
   },
   "C03-T07-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.428Z",
+    "aktualisiert": "2026-12-30T09:33:52.464Z",
     "buffer_id": "6b15b41d53f3e69d92e2a31a",
     "gesendet": "2026-12-10T17:30:00.000Z",
     "werte": {
@@ -2626,7 +2626,7 @@
     }
    },
    "youtube": {
-    "aktualisiert": "2026-12-28T14:15:28.497Z",
+    "aktualisiert": "2026-12-29T20:01:07.058Z",
     "buffer_id": "6b15b41dd2f760b733998b98",
     "gesendet": "2026-12-10T17:30:00.000Z",
     "werte": {
@@ -2639,7 +2639,7 @@
   },
   "C03-T08-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.428Z",
+    "aktualisiert": "2026-12-30T09:33:52.464Z",
     "buffer_id": "6b15b41fb623788d98cf2531",
     "gesendet": "2026-12-11T17:30:00.000Z",
     "werte": {
@@ -2655,7 +2655,7 @@
     }
    },
    "tiktok": {
-    "aktualisiert": "2026-12-29T12:02:22.580Z",
+    "aktualisiert": "2026-12-30T11:05:40.991Z",
     "buffer_id": "6b15b41f584d9bf481ef01c1",
     "gesendet": "2026-12-11T17:30:00.000Z",
     "werte": {
@@ -2670,7 +2670,7 @@
     }
    },
    "youtube": {
-    "aktualisiert": "2026-12-28T14:15:28.497Z",
+    "aktualisiert": "2026-12-29T20:01:07.058Z",
     "buffer_id": "6b15b420b623788d98cf259e",
     "gesendet": "2026-12-11T17:30:00.000Z",
     "werte": {
@@ -2683,7 +2683,7 @@
   },
   "C03-T09-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.428Z",
+    "aktualisiert": "2026-12-30T09:33:52.464Z",
     "buffer_id": "6b15b420b623788d98cf25da",
     "gesendet": "2026-12-12T17:30:00.000Z",
     "werte": {
@@ -2699,7 +2699,7 @@
     }
    },
    "tiktok": {
-    "aktualisiert": "2026-12-29T12:02:22.580Z",
+    "aktualisiert": "2026-12-30T11:05:40.991Z",
     "buffer_id": "6b15b421584d9bf481ef0280",
     "gesendet": "2026-12-12T17:30:00.000Z",
     "werte": {
@@ -2716,7 +2716,7 @@
   },
   "C03-T10-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.428Z",
+    "aktualisiert": "2026-12-30T09:33:52.464Z",
     "buffer_id": "6b1823bfe263ac2910e2cb7c",
     "gesendet": "2026-12-13T17:30:00.000Z",
     "werte": {
@@ -2732,7 +2732,7 @@
     }
    },
    "youtube": {
-    "aktualisiert": "2026-12-28T14:15:28.497Z",
+    "aktualisiert": "2026-12-29T20:01:07.058Z",
     "buffer_id": "6b1823c06dfcee8b4c864ec9",
     "gesendet": "2026-12-13T17:30:00.000Z",
     "werte": {
@@ -2745,7 +2745,7 @@
   },
   "C03-T11-K": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.428Z",
+    "aktualisiert": "2026-12-30T09:33:52.464Z",
     "buffer_id": "6b1823c2e263ac2910e2cd0b",
     "gesendet": "2026-12-14T11:30:00.000Z",
     "werte": {
@@ -2762,7 +2762,7 @@
   },
   "C03-T11-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.428Z",
+    "aktualisiert": "2026-12-30T09:33:52.464Z",
     "buffer_id": "6b1998945232f4ddc2ae6173",
     "gesendet": "2026-12-14T17:30:00.000Z",
     "werte": {
@@ -2778,7 +2778,7 @@
     }
    },
    "tiktok": {
-    "aktualisiert": "2026-12-29T12:02:22.580Z",
+    "aktualisiert": "2026-12-30T11:05:40.991Z",
     "buffer_id": "6b199894c9f68c148ddd9fa2",
     "gesendet": "2026-12-14T17:30:00.000Z",
     "werte": {
@@ -2793,7 +2793,7 @@
     }
    },
    "youtube": {
-    "aktualisiert": "2026-12-28T14:15:28.497Z",
+    "aktualisiert": "2026-12-29T20:01:07.058Z",
     "buffer_id": "6b199895c66f35512b15b376",
     "gesendet": "2026-12-14T17:30:00.000Z",
     "werte": {
@@ -2806,7 +2806,7 @@
   },
   "C03-T12-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.428Z",
+    "aktualisiert": "2026-12-30T09:33:52.464Z",
     "buffer_id": "6b199896c9f68c148ddd9fa5",
     "gesendet": "2026-12-15T17:30:00.000Z",
     "werte": {
@@ -2824,7 +2824,7 @@
   },
   "C03-T13-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.428Z",
+    "aktualisiert": "2026-12-30T09:33:52.464Z",
     "buffer_id": "6b1b021350fca4d995286bae",
     "gesendet": "2026-12-16T17:30:00.000Z",
     "werte": {
@@ -2840,7 +2840,7 @@
     }
    },
    "tiktok": {
-    "aktualisiert": "2026-12-29T12:02:22.580Z",
+    "aktualisiert": "2026-12-30T11:05:40.991Z",
     "buffer_id": "6b1b0213625585b8a1ca7c2e",
     "gesendet": "2026-12-16T17:30:00.000Z",
     "werte": {
@@ -2855,7 +2855,7 @@
     }
    },
    "youtube": {
-    "aktualisiert": "2026-12-28T14:15:28.497Z",
+    "aktualisiert": "2026-12-29T20:01:07.058Z",
     "buffer_id": "6b1b0214244e24c9f77f8f25",
     "gesendet": "2026-12-16T17:30:00.000Z",
     "werte": {
@@ -2868,7 +2868,7 @@
   },
   "C03-T14-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.428Z",
+    "aktualisiert": "2026-12-30T09:33:52.464Z",
     "buffer_id": "6b1c646ba005c256b611c04c",
     "gesendet": "2026-12-17T17:30:00.000Z",
     "werte": {
@@ -2884,7 +2884,7 @@
     }
    },
    "tiktok": {
-    "aktualisiert": "2026-12-29T12:02:22.580Z",
+    "aktualisiert": "2026-12-30T11:05:40.991Z",
     "buffer_id": "6b1c646ca005c256b611c04f",
     "gesendet": "2026-12-17T17:30:00.000Z",
     "werte": {
@@ -2901,7 +2901,7 @@
   },
   "C03-T15-K": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.428Z",
+    "aktualisiert": "2026-12-30T09:33:52.464Z",
     "buffer_id": "6b1da4c7466ad54a078935ce",
     "gesendet": "2026-12-18T11:30:00.000Z",
     "werte": {
@@ -2918,7 +2918,7 @@
   },
   "C03-T15-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.428Z",
+    "aktualisiert": "2026-12-30T09:33:52.464Z",
     "buffer_id": "6b1da4c7466ad54a078935cf",
     "gesendet": "2026-12-18T17:30:00.000Z",
     "werte": {
@@ -2934,7 +2934,7 @@
     }
    },
    "youtube": {
-    "aktualisiert": "2026-12-28T14:15:28.497Z",
+    "aktualisiert": "2026-12-29T20:01:07.058Z",
     "buffer_id": "6b1da4c8f30f22d706e5a65f",
     "gesendet": "2026-12-18T17:30:00.000Z",
     "werte": {
@@ -2947,7 +2947,7 @@
   },
   "C03-T16-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.428Z",
+    "aktualisiert": "2026-12-30T09:33:52.464Z",
     "buffer_id": "6b1eef08409ff957988b1d91",
     "gesendet": "2026-12-19T17:30:00.000Z",
     "werte": {
@@ -2963,7 +2963,7 @@
     }
    },
    "tiktok": {
-    "aktualisiert": "2026-12-29T12:02:22.580Z",
+    "aktualisiert": "2026-12-30T11:05:40.991Z",
     "buffer_id": "6b1eef09bee0e9daaefbe443",
     "gesendet": "2026-12-19T17:30:00.000Z",
     "werte": {
@@ -2980,7 +2980,7 @@
   },
   "C03-T17-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.428Z",
+    "aktualisiert": "2026-12-30T09:33:52.464Z",
     "buffer_id": "6b2058cb716257528b9f3323",
     "gesendet": "2026-12-20T17:30:00.000Z",
     "werte": {
@@ -2996,11 +2996,11 @@
     }
    },
    "tiktok": {
-    "aktualisiert": "2026-12-29T12:02:22.580Z",
+    "aktualisiert": "2026-12-30T11:05:40.991Z",
     "buffer_id": "6b2058cb716257528b9f3324",
     "gesendet": "2026-12-20T17:30:00.000Z",
     "werte": {
-     "averageTimeWatched": 11.41,
+     "averageTimeWatched": 11,
      "comments": 0,
      "engagementRate": 0,
      "reach": 1,
@@ -3013,7 +3013,7 @@
   },
   "C03-T18-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.428Z",
+    "aktualisiert": "2026-12-30T09:33:52.463Z",
     "buffer_id": "6b21db5feef6e307abf101a1",
     "gesendet": "2026-12-21T17:30:00.000Z",
     "werte": {
@@ -3029,7 +3029,7 @@
     }
    },
    "tiktok": {
-    "aktualisiert": "2026-12-29T12:02:22.580Z",
+    "aktualisiert": "2026-12-30T11:05:40.991Z",
     "buffer_id": "6b21db5feef6e307abf101a2",
     "gesendet": "2026-12-21T17:30:00.000Z",
     "werte": {
@@ -3044,7 +3044,7 @@
     }
    },
    "youtube": {
-    "aktualisiert": "2026-12-28T14:15:28.497Z",
+    "aktualisiert": "2026-12-29T20:01:07.058Z",
     "buffer_id": "6b21db6012bc60aa18bfcf9c",
     "gesendet": "2026-12-21T17:30:00.000Z",
     "werte": {
@@ -3057,7 +3057,7 @@
   },
   "C03-T19-K": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.427Z",
+    "aktualisiert": "2026-12-30T09:33:52.463Z",
     "buffer_id": "6b22ade8c0caded622e277cf",
     "gesendet": "2026-12-22T11:30:00.000Z",
     "werte": {
@@ -3074,7 +3074,7 @@
   },
   "C03-T19-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.427Z",
+    "aktualisiert": "2026-12-30T09:33:52.463Z",
     "buffer_id": "6b23c202f2bd8d8bcf99da98",
     "gesendet": "2026-12-22T17:30:00.000Z",
     "werte": {
@@ -3090,7 +3090,7 @@
     }
    },
    "youtube": {
-    "aktualisiert": "2026-12-28T14:15:28.497Z",
+    "aktualisiert": "2026-12-29T20:01:07.057Z",
     "buffer_id": "6b23c203419d8358edede9dc",
     "gesendet": "2026-12-22T17:30:00.000Z",
     "werte": {
@@ -3103,7 +3103,7 @@
   },
   "C03-T20-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.427Z",
+    "aktualisiert": "2026-12-30T09:33:52.463Z",
     "buffer_id": "6b250d72d38ef6b539337123",
     "gesendet": "2026-12-23T17:30:00.000Z",
     "werte": {
@@ -3119,7 +3119,7 @@
     }
    },
    "tiktok": {
-    "aktualisiert": "2026-12-29T12:02:22.580Z",
+    "aktualisiert": "2026-12-30T11:05:40.991Z",
     "buffer_id": "6b250d722bc32512faea2f9f",
     "gesendet": "2026-12-23T17:30:00.000Z",
     "werte": {
@@ -3134,7 +3134,7 @@
     }
    },
    "youtube": {
-    "aktualisiert": "2026-12-28T14:15:28.497Z",
+    "aktualisiert": "2026-12-29T20:01:07.057Z",
     "buffer_id": "6b250d7356e670e556ce5248",
     "gesendet": "2026-12-23T17:30:00.000Z",
     "werte": {
@@ -3147,7 +3147,7 @@
   },
   "C03-T21-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.427Z",
+    "aktualisiert": "2026-12-30T09:33:52.463Z",
     "buffer_id": "6b2657c9d0c4ec9f2a518a72",
     "gesendet": "2026-12-24T17:30:00.000Z",
     "werte": {
@@ -3163,20 +3163,20 @@
     }
    },
    "youtube": {
-    "aktualisiert": "2026-12-28T14:15:28.497Z",
+    "aktualisiert": "2026-12-29T20:01:07.057Z",
     "buffer_id": "6b2657ca87352906be16af43",
     "gesendet": "2026-12-24T17:30:00.000Z",
     "werte": {
      "comments": 0,
      "engagementRate": 0.56,
      "reactions": 6,
-     "views": 1068
+     "views": 1070
     }
    }
   },
   "C03-T22-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.427Z",
+    "aktualisiert": "2026-12-30T09:33:52.463Z",
     "buffer_id": "6b27aa9acdca2b4c2a778818",
     "gesendet": "2026-12-25T17:30:00.000Z",
     "werte": {
@@ -3192,14 +3192,14 @@
     }
    },
    "tiktok": {
-    "aktualisiert": "2026-12-29T12:02:22.580Z",
+    "aktualisiert": "2026-12-30T11:05:40.991Z",
     "buffer_id": "6b27aa9bcdca2b4c2a778819",
     "gesendet": "2026-12-25T17:30:00.000Z",
     "werte": {
      "averageTimeWatched": 6.05,
      "comments": 0,
      "engagementRate": 3.38,
-     "reach": 474,
+     "reach": 476,
      "reactions": 17,
      "shares": 0,
      "totalTimeWatched": 55.37,
@@ -3209,7 +3209,7 @@
   },
   "C03-T23-K": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.427Z",
+    "aktualisiert": "2026-12-30T09:33:52.463Z",
     "buffer_id": "6b2914025697d6cc9213f086",
     "gesendet": "2026-12-26T11:30:00.000Z",
     "werte": {
@@ -3226,7 +3226,7 @@
   },
   "C03-T23-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.427Z",
+    "aktualisiert": "2026-12-30T09:33:52.463Z",
     "buffer_id": "6b2914020490cf808161306d",
     "gesendet": "2026-12-26T17:30:00.000Z",
     "werte": {
@@ -3242,7 +3242,7 @@
     }
    },
    "tiktok": {
-    "aktualisiert": "2026-12-29T12:02:22.580Z",
+    "aktualisiert": "2026-12-30T11:05:40.991Z",
     "buffer_id": "6b29140347258d916e23d490",
     "gesendet": "2026-12-26T17:30:00.000Z",
     "werte": {
@@ -3259,7 +3259,7 @@
   },
   "C03-T24-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.427Z",
+    "aktualisiert": "2026-12-30T09:33:52.463Z",
     "buffer_id": "6b2a627d4922e6db938474ab",
     "gesendet": "2026-12-27T17:30:00.000Z",
     "werte": {
@@ -3275,14 +3275,14 @@
     }
    },
    "tiktok": {
-    "aktualisiert": "2026-12-29T12:02:22.580Z",
+    "aktualisiert": "2026-12-30T11:05:40.991Z",
     "buffer_id": "6b2a627ec25139f5a6ee3d71",
     "gesendet": "2026-12-27T17:30:00.000Z",
     "werte": {
      "averageTimeWatched": 4.81,
      "comments": 0,
      "engagementRate": 0.98,
-     "reach": 268,
+     "reach": 305,
      "reactions": 3,
      "shares": 0,
      "totalTimeWatched": 26.7,
@@ -3290,44 +3290,70 @@
     }
    },
    "youtube": {
-    "aktualisiert": "2026-12-28T14:15:28.497Z",
+    "aktualisiert": "2026-12-29T20:01:07.057Z",
     "buffer_id": "6b2a627e4922e6db938474af",
     "gesendet": "2026-12-27T17:30:00.000Z",
     "werte": {
      "comments": 0,
      "engagementRate": 0.23,
      "reactions": 1,
-     "views": 440
+     "views": 433
     }
    }
   },
   "C03-T25-V": {
    "instagram": {
-    "aktualisiert": "2026-12-29T10:33:43.427Z",
+    "aktualisiert": "2026-12-30T09:33:52.463Z",
     "buffer_id": "6b2bb1e014f0d75afdc6809f",
     "gesendet": "2026-12-28T17:30:00.000Z",
     "werte": {
-     "averageTimeWatched": 1.24,
+     "averageTimeWatched": 2.54,
      "comments": 0,
-     "engagementRate": 12.5,
-     "reach": 8,
+     "engagementRate": 7.69,
+     "reach": 13,
      "reactions": 1,
      "saves": 0,
      "shares": 0,
-     "totalTimeWatched": 0.19,
-     "views": 9
+     "totalTimeWatched": 0.59,
+     "views": 14
     }
    },
    "youtube": {
-    "aktualisiert": "2026-12-28T17:35:13.945Z",
+    "aktualisiert": "2026-12-29T20:01:07.057Z",
     "buffer_id": "6b2bb1e014f0d75afdc680a0",
     "gesendet": "2026-12-28T17:30:00.000Z",
     "werte": {
      "comments": 0,
      "engagementRate": 0,
      "reactions": 0,
-     "views": 0
+     "views": 293
     }
+   }
+  },
+  "C03-T26-V": {
+   "instagram": {
+    "aktualisiert": "2026-12-30T09:33:52.463Z",
+    "buffer_id": "6b2d037e19ced2050aafde7c",
+    "gesendet": "2026-12-29T17:30:00.000Z",
+    "werte": {
+     "averageTimeWatched": 2.63,
+     "comments": 0,
+     "engagementRate": 0,
+     "reach": 2,
+     "reactions": 0,
+     "saves": 0,
+     "shares": 0,
+     "totalTimeWatched": 0.13,
+     "views": 3
+    }
+   }
+  },
+  "C03-T27-K": {
+   "instagram": {
+    "aktualisiert": "2026-12-24T11:35:27.973Z",
+    "buffer_id": "6b2d037ff3f624c49fd9d76a",
+    "gesendet": "2026-12-30T11:30:00.000Z",
+    "werte": {}
    }
   }
  },
@@ -3346,27 +3372,27 @@
    "name": "der EIGENE Ratgeber"
   }
  },
- "stand": "2026-12-29T15:26+00:00",
+ "stand": "2026-12-30T14:42+00:00",
  "summen_30_tage": {
   "instagram": {
-   "averageTimeWatched": 3.82,
+   "averageTimeWatched": 3.9,
    "comments": 1,
-   "engagementRate": 1.38,
+   "engagementRate": 1.41,
    "follows": 0,
    "postCount": 33,
-   "reach": 1014,
-   "reactions": 12,
+   "reach": 920,
+   "reactions": 11,
    "saves": 1,
    "shares": 0,
-   "totalTimeWatched": 67.38,
-   "views": 1160
+   "totalTimeWatched": 64.98,
+   "views": 1059
   },
   "tiktok": {
-   "averageTimeWatched": 2.74,
+   "averageTimeWatched": 2.88,
    "comments": 0,
    "engagementRate": 1.78,
-   "postCount": 18,
-   "reach": 1048,
+   "postCount": 17,
+   "reach": 1087,
    "reactions": 20,
    "shares": 0,
    "totalTimeWatched": 100.2,
@@ -3374,10 +3400,10 @@
   },
   "youtube": {
    "comments": 0,
-   "engagementRate": 0.34,
+   "engagementRate": 0.31,
    "postCount": 15,
    "reactions": 12,
-   "views": 3522
+   "views": 3810
   }
  }
 }
