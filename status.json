@@ -919,7 +919,7 @@
     "meldungen": [
      "Variante 1: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
     ],
-    "zeit": "2026-12-29T13:40+01:00"
+    "zeit": "2026-12-30T12:58+01:00"
    }
   },
   "gerendert": "2026-12-29T13:37+01:00",
@@ -928,12 +928,27 @@
   ]
  },
  "C03-T02-V": {
+  "buffer": {
+   "instagram": "6b34f1fc2d966fc1e395180e"
+  },
+  "fehler": {
+   "youtube": {
+    "meldungen": [
+     "Variante 1: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+    ],
+    "zeit": "2026-12-30T12:58+01:00"
+   }
+  },
   "gerendert": "2026-12-30T12:55+01:00",
   "medien": [
    "C03-T02-V.mp4"
   ]
  },
  "C03-T03-K": {
+  "buffer": {
+   "instagram": "6b34f1fd1ce30ac4b7ddd2f3"
+  },
+  "fertig": true,
   "gerendert": "2026-12-30T12:55+01:00",
   "medien": [
    "C03-T03-K_01.jpg",
